@@ -58,6 +58,12 @@ Both mods have been recognized by Transport Fever 3, and the airport constructio
 | Balanced module pricing | Correction required |
 | Functional land reservation | Design requirement; engine support unverified |
 
+### Technical testing tracker
+
+[Darkstar Flight Test 002 — master functional test tracker (Prototype 0.2)](https://github.com/caleadfooter/TF3/issues/13)
+
+The tracker records all 42 functional test cases, individual results, supporting findings and links to the engineering defects. Consult the live tracker for current status; pending tests are not verified functionality.
+
 ### Active engineering register
 
 | ID | Engineering issue |
