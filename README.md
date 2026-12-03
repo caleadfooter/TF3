@@ -8,7 +8,7 @@
 **Build the foundation. Expand with purpose. Keep the network moving.**
 
 ![Development](https://img.shields.io/badge/Development-Experimental-315b83)
-![Prototype](https://img.shields.io/badge/Prototype-0.1-orange)
+![Prototype](https://img.shields.io/badge/Prototype-0.2-orange)
 ![Release](https://img.shields.io/badge/Public%20release-Not%20yet%20available-lightgrey)
 
 ---
@@ -42,21 +42,25 @@ A companion project intended to integrate airport cargo specialization with Mave
 
 ## Darkstar flight test program
 
-**Current baseline: Prototype 0.1**
+**Current test baseline: Prototype 0.2 | Darkstar Flight Test 002**
 
-Both mods have been recognized by Transport Fever 3, and the airport construction menu has appeared in-game. Initial flight testing revealed important construction, pricing and modular expansion defects.
+Prototype 0.1 established initial mod recognition and construction-menu availability. Prototype 0.2 has been activated and tested in-game, demonstrating initial airport placement, improved runway appearance and expansion to 10 or more terminals. Third and fourth runway placement and passenger capacity verification failed. Experimental land reservation also produced a runtime error.
 
-**Prototype 0.2 is the next engineering target, not a released or validated build.**
+**Next engineering target: Prototype 0.3 (Darkstar Flight Test 003).** This is a proposed corrective build, not a released or validated prototype.
 
 | Milestone | Status |
 | --- | --- |
-| Mod recognition and game loading | Observed |
-| Airport construction menu | Observed |
-| Initial airport placement | Observed, defects present |
-| Operational runway and aircraft routing | Not validated |
-| Modular expansion and intermodal connections | Defects reported / not validated |
-| Balanced module pricing | Correction required |
-| Functional land reservation | Design requirement; engine support unverified |
+| Mod recognition, activation and game loading | Observed in-game |
+| Airport construction menu and initial placement | Observed in-game |
+| Expansion to 10 or more terminals | PASS |
+| Third and fourth runway placement | FAIL |
+| Passenger terminal capacity verification | FAIL |
+| Operational runway and aircraft routing | Not tested in submitted matrix |
+| Cargo capacity and intermodal operations | Not tested in submitted matrix |
+| Economic verification | Not tested in submitted matrix |
+| Experimental land reservation activation | FAIL; runtime error, tracked separately |
+
+**Flight Test 002 checkpoint:** 42 functional test cases; 1 PASS, 3 FAIL, 38 PENDING, 0 BLOCKED. Four cases assessed (9.5%). Additional observations and the reservation failure are tracked separately from this matrix. No unverified functionality is considered operational.
 
 ### Technical testing tracker
 
