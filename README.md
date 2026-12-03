@@ -134,4 +134,4 @@ Transport Fever 3 and any referenced third-party projects remain the property of
 
 **Maverick Engineering** · Darkstar Flight Test Program
 
-*One project at a time. Nothing gets forgotten.*
+*One project at a time. Nothing gets forgotten. Just a little bit more...*
