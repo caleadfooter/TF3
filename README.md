@@ -104,6 +104,26 @@ Future projects are documented here so ideas are preserved without interrupting 
 
 *Approved concept artwork for the Maverick Air Cargo Adapter.*
 
+## Credits & acknowledgments
+
+Maverick Engineering appreciates the work of the Transport Fever 3 modding community. We acknowledge the original creators of the projects that inform our development and compatibility work.
+
+| Creator | Original project | Role in Maverick Engineering |
+| --- | --- | --- |
+| **NewBread_** | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (mod.io ID 6526800) | Upstream cargo specialization integration for Maverick Air Cargo Adapter; operational compatibility is still being validated. |
+| **QQ** (as credited in the mod titles) | QQ's large Airports (mod.io ID 6446502); QQ's new Terminals (mod.io ID 6466183) | Airport construction and modular terminal research references; not declared runtime dependencies. |
+| **SylvesterSezer** | [Road&Rail Station Expander](https://mod.io/g/transportfever3/m/road-station-expander-available-in-14-languages) (mod.io ID 6450506) | Compatibility target for station expansion; airport integration remains an open engineering issue. |
+| **Urban Games** | Transport Fever 3 | Base game, vanilla infrastructure and underlying modding framework. |
+
+### Attribution and compatibility audit
+
+- Paranox-related compatibility is also under investigation. Exact upstream project titles, creator metadata and integration details must be confirmed before adding definitive attribution.
+- The local development workspace will be audited for every external code reference, model, texture, script and required dependency. This acknowledgment list is preliminary, not a complete software bill of materials.
+- Distinguish actual dependencies or reused assets from research references and mods installed for compatibility testing. Credit does not establish endorsement, collaboration, licensing permission or verified compatibility.
+- Before any public release, verify the original creator names, upstream links, applicable licenses and redistribution permissions, and include required notices in the packages and documentation.
+
+Thank you to the creators who share their work and make the Transport Fever community possible.
+
 ## Project status & attribution
 
 This is a private, experimental development repository. Features described as objectives are not promises of engine support or completed functionality. Public distribution, installation packages and licensing terms have not yet been established.
