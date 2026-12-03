@@ -100,8 +100,6 @@ Future projects are documented here so ideas are preserved without interrupting 
 7. Record results as **PASS**, **FAIL**, **BLOCKED** or **NOT TESTED**. Static validation is not proof of in-game functionality.
 8. Obtain human approval before deployment to the live game environment.
 
-> AI assists. AI cross-checks. AI challenges. Human judgment commands.
-
 ## Project artwork
 
 ### Maverick Air Cargo Adapter
