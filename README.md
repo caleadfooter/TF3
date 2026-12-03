@@ -8,7 +8,7 @@
 **Build the foundation. Expand with purpose. Keep the network moving.**
 
 ![Development](https://img.shields.io/badge/Development-Experimental-315b83)
-![Prototype](https://img.shields.io/badge/Prototype-0.2-orange)
+![Prototype](https://img.shields.io/badge/Prototype-0.4-orange)
 ![Release](https://img.shields.io/badge/Public%20release-Not%20yet%20available-lightgrey)
 
 ---
@@ -27,7 +27,7 @@ An independent airport and heliport development project inspired by the scale an
 
 **Design objectives**
 
-- Begin with one operational fixed-wing runway and expand toward four parallel runways, subject to verified engine capabilities.
+- Begin with one operational fixed-wing runway and expand toward an integrated four-runway airport campus using two modular airport entities, each with up to two runways, subject to in-game validation.
 - Support 10 or more expandable passenger and cargo terminals, including facilities for widebody aircraft.
 - Provide independently placeable taxiways, aprons, aircraft depots and optional helipads.
 - Develop a separate expandable heliport.
@@ -36,17 +36,23 @@ An independent airport and heliport development project inspired by the scale an
 - Reserve land for future airport growth with visible security fencing and functional protection against automatic town development.
 - Maintain appropriate construction and operating costs based on comparable vanilla infrastructure.
 
+**Architecture decision (December 3, 2026):** Following repeated third-runway construction rejections in Flight Tests 002–004, development is shifting from a single four-runway entity (Option A) to an integrated dual-airport campus (Option B). A compiled engine limit has not been established. The single-entity research and historical test results are retained; the new architecture is not yet implemented or operationally validated. See [MAE-004](https://github.com/caleadfooter/TF3/issues/4).
+
 ### Maverick Air Cargo Adapter
 
 A companion project intended to integrate airport cargo specialization with Maverick infrastructure, including Goods, Flatbed, Liquid and Bulk categories. Compatibility and operational behavior require further validation.
 
 ## Darkstar flight test program
 
-**Current test baseline: Prototype 0.2 | Darkstar Flight Test 002**
+**Latest test cycle: Prototype 0.4 | Darkstar Flight Test 004**
+
+Prototype 0.3 and 0.4 testing continued to encounter third-runway placement rejection. The exact installed correction revision for the latest attempt remains unconfirmed. Option B is the approved next engineering direction; no operational validation or public release is claimed.
+
+**Historical baseline: Prototype 0.2 | Darkstar Flight Test 002**
 
 Prototype 0.1 established initial mod recognition and construction-menu availability. Prototype 0.2 has been activated and tested in-game, demonstrating initial airport placement, improved runway appearance and expansion to 10 or more terminals. Third and fourth runway placement and passenger capacity verification failed. Experimental land reservation also produced a runtime error.
 
-**Next engineering target: Prototype 0.3 (Darkstar Flight Test 003).** This is a proposed corrective build, not a released or validated prototype.
+Prototype 0.3 and 0.4 corrective research followed this checkpoint. The table below preserves the Flight Test 002 milestone record.
 
 | Milestone | Status |
 | --- | --- |
@@ -75,7 +81,7 @@ The tracker records all 42 functional test cases, individual results, supporting
 | MAE-001 | [Expander compatibility](https://github.com/caleadfooter/TF3/issues/1) |
 | MAE-002 | [Remove default helipads; provide optional modules](https://github.com/caleadfooter/TF3/issues/2) |
 | MAE-003 | [Correct uniform $5.4M module pricing](https://github.com/caleadfooter/TF3/issues/3) |
-| MAE-004 | [Restore missing initial runway](https://github.com/caleadfooter/TF3/issues/4) |
+| MAE-004 | [Runway construction and integrated dual-airport architecture](https://github.com/caleadfooter/TF3/issues/4) |
 | MAE-005 | [Validate modular placement, routing and textures](https://github.com/caleadfooter/TF3/issues/5) |
 | MAE-006 | [Airport perimeter fencing and functional land reservation](https://github.com/caleadfooter/TF3/issues/6) |
 
