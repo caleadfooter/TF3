@@ -1,6 +1,10 @@
 # ✈️ MAVERICK ENGINEERING
 ### Transport Fever 3 | Infrastructure & Logistics Development
 
+![Maverick Airport Engineering concept cover: an international airport at blue hour with passenger terminals, runways and ground transport](assets/readme/maverick-airport-engineering-cover.webp)
+
+*Maverick Airport Engineering — approved concept artwork.*
+
 **Build the foundation. Expand with purpose. Keep the network moving.**
 
 ![Development](https://img.shields.io/badge/Development-Experimental-315b83)
@@ -91,6 +95,14 @@ Future projects are documented here so ideas are preserved without interrupting 
 8. Obtain human approval before deployment to the live game environment.
 
 > AI assists. AI cross-checks. AI challenges. Human judgment commands.
+
+## Project artwork
+
+### Maverick Air Cargo Adapter
+
+![Maverick Air Cargo Adapter concept cover: a widebody freighter and cargo terminal at blue hour](assets/readme/maverick-air-cargo-adapter-cover.webp)
+
+*Approved concept artwork for the Maverick Air Cargo Adapter.*
 
 ## Project status & attribution
 
