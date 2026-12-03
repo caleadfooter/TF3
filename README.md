@@ -92,6 +92,8 @@ Future projects are documented here so ideas are preserved without interrupting 
 | R&D-003 | [JFK-inspired airport](https://github.com/caleadfooter/TF3/issues/9) | TWA Flight Center-inspired architecture and Solari split-flap displays. |
 | R&D-004 | [Intermodal logistics hub](https://github.com/caleadfooter/TF3/issues/10) | Southern California Logistics-inspired integration of airport and freight rail operations. |
 | R&D-005 | [Automated pipeline logistics](https://github.com/caleadfooter/TF3/issues/11) | Investigate automation of legitimate pipeline delivery mechanics. |
+| R&D-006 | [Operating manual](https://github.com/caleadfooter/TF3/issues/12) | Verified user instructions, construction procedures and troubleshooting. |
+| R&D-007 | [Custom transportation subsidies](https://github.com/caleadfooter/TF3/issues/14) | Objective-based transportation incentives, including a proposed Mach 10 Burger contract. |
 
 ## Engineering standards
 
