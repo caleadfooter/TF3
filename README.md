@@ -111,10 +111,10 @@ Maverick Engineering appreciates the work of the Transport Fever 3 modding commu
 | Creator | Original project | Role in Maverick Engineering |
 | --- | --- | --- |
 | **NewBread_** | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (mod.io ID 6526800) | Upstream cargo specialization integration for Maverick Air Cargo Adapter; operational compatibility is still being validated. |
-| **QQxiaoshui-2** | [QQ's large Airports](https://mod.io/g/transportfever3/m/qqs-large-airports#description) (mod.io ID 6446502); [QQ's new Terminals](https://mod.io/g/transportfever3/m/qqs-new-terminals#description) (mod.io ID 6466183) | Airport construction and modular terminal research references; not declared runtime dependencies. |
-| **SylvesterSezer** | [Road&Rail Station Expander](https://mod.io/g/transportfever3/m/road-station-expander-available-in-14-languages) (mod.io ID 6450506) | Compatibility target for station expansion; airport integration remains an open engineering issue. |
+| **[QQxiaoshui-2](https://mod.io/g/transportfever3/u/qqxiaoshui-2)** | [QQ's large Airports](https://mod.io/g/transportfever3/m/qqs-large-airports#description) (mod.io ID 6446502); [QQ's new Terminals](https://mod.io/g/transportfever3/m/qqs-new-terminals#description) (mod.io ID 6466183) | Airport construction and modular terminal research references; not declared runtime dependencies. |
+| **[SylvesterSezer](https://mod.io/g/transportfever3/u/sylvestersezer)** | [Road&Rail Station Expander](https://mod.io/g/transportfever3/m/road-station-expander-available-in-14-languages) (mod.io ID 6450506) | Compatibility target for station expansion; airport integration remains an open engineering issue. |
 | **[Urban Games](https://www.urbangames.com/)** | Transport Fever 3 | Game developer; base game, vanilla infrastructure and underlying modding framework. |
-| **Paradox Interactive** | [Transport Fever 3](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/paradox-interactive-to-publish-urban-games-transport-fever-3-in-2026) | Game publisher. |
+| **[Paradox Interactive](https://www.paradoxinteractive.com/)** | [Transport Fever 3](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/paradox-interactive-to-publish-urban-games-transport-fever-3-in-2026) | Game publisher. |
 
 ### Attribution and compatibility audit
 
