@@ -126,7 +126,9 @@ Thank you to the creators who share their work and make the Transport Fever comm
 
 ## Project status & attribution
 
-This is a private, experimental development repository. Features described as objectives are not promises of engine support or completed functionality. Public distribution, installation packages and licensing terms have not yet been established.
+This public repository serves as the Maverick Engineering technical portfolio and development record. It showcases project planning, concept artwork, engineering requirements, issue tracking, quality assurance and the development roadmap.
+
+Experimental source code and game files are maintained separately from this public portfolio. Public visibility does not constitute an open-source software release. Features described as objectives are not promises of engine support or completed functionality. Public software distribution, installation packages and licensing terms have not yet been established.
 
 Transport Fever 3 and any referenced third-party projects remain the property of their respective rights holders. Maverick Engineering is an independent community development project and is not affiliated with the game's developer or the operators of real-world airports. Third-party references are for compatibility or design inspiration; redistribution requires appropriate authorization.
 
