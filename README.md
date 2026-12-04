@@ -184,7 +184,6 @@ Following the v1.0.0 release, planned enhancements and future projects are track
 | — | R&D-004 | [Intermodal logistics hub](https://github.com/caleadfooter/TF3/issues/10) | Southern California Logistics-inspired integration of airport and freight rail operations. |
 | — | R&D-005 | [Automated pipeline logistics](https://github.com/caleadfooter/TF3/issues/11) | Investigate automation of legitimate pipeline delivery mechanics. |
 | — | R&D-007 | [Custom transportation subsidies](https://github.com/caleadfooter/TF3/issues/14) | Objective-based transportation incentives, including a proposed Mach 10 Burger contract. |
-| **Done** | R&D-006 | [Official Operating Manual](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual) ([#12](https://github.com/caleadfooter/TF3/issues/12)) | Published live on mod.io: pre-placement settings, 4-runway ATC setup, underpass, and transit walkthrough. |
 
 Roadmap entries describe future work and are separate from the current downloadable packages.
 
