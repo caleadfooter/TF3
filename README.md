@@ -7,7 +7,7 @@
 ![Version](https://img.shields.io/badge/Version-1.0.0-315b83)
 ![Released](https://img.shields.io/badge/Released-December%204%2C%202026-315b83)
 
-**Available now:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) · [@maverick-mach10](https://mod.io/u/maverick-mach10)
+**Available now:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) · [Official Operating Manual](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual) · [@maverick-mach10](https://mod.io/u/maverick-mach10)
 
 ![Maverick Airport Engineering concept cover: an international airport at blue hour with passenger terminals, runways and ground transport](assets/readme/maverick-airport-engineering-cover.webp)
 
@@ -50,7 +50,7 @@ The adapter requires the airport and the separately installed original specializ
 3. Enable the chosen mods and their required dependencies in your game configuration. Begin with a duplicate test save and keep existing saves backed up.
 4. Choose the airport's range and layout options before placement, then expand through the native construction configuration tools. The one-depot limit prevents adding a second depot.
 
-Use the mod.io listings for published downloads. The [operating manual](https://github.com/caleadfooter/TF3/issues/12) remains a separate documentation project.
+- **[Official Operating Manual (mod.io Guide)](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual)** — Pre-placement settings, 4-runway ATC setup, Large Street underpass, and World Way Bus & Tram station walkthrough
 
 ## Our mission
 
@@ -162,6 +162,7 @@ When reporting a problem, include the mod version, TF3 build, enabled dependenci
 
 Development source, testbeds, packaging and supporting documents are on the [Option C development branch](https://github.com/caleadfooter/TF3/tree/option-c-0.6.0).
 
+- **[Official Operating Manual (mod.io Guide)](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual)** — Pre-placement settings, 4-runway ATC setup, Large Street underpass, and World Way Bus & Tram station walkthrough
 - [Source and development files](https://github.com/caleadfooter/TF3/tree/option-c-0.6.0)
 - [Archived release packages and checksums](https://github.com/caleadfooter/TF3/tree/option-c-0.6.0/releases)
 - [Development test matrix and limitations](https://github.com/caleadfooter/TF3/blob/option-c-0.6.0/TEST_MATRIX_AND_LIMITATIONS.md)
