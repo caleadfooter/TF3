@@ -1,17 +1,56 @@
 # ✈️ MAVERICK ENGINEERING
 ### Transport Fever 3 | Infrastructure & Logistics Development
 
-![Maverick Airport Engineering concept cover: an international airport at blue hour with passenger terminals, runways and ground transport](assets/readme/maverick-airport-engineering-cover.webp)
-
-*Maverick Airport Engineering — approved concept artwork.*
-
 **Build the foundation. Expand with purpose. Keep the network moving.**
 
-![Development](https://img.shields.io/badge/Development-Experimental-315b83)
-![Prototype](https://img.shields.io/badge/Prototype-0.4-orange)
-![Release](https://img.shields.io/badge/Public%20release-Not%20yet%20available-lightgrey)
+![Public release](https://img.shields.io/badge/Public%20release-Live-brightgreen)
+![Version](https://img.shields.io/badge/Version-1.0.0-315b83)
+![Released](https://img.shields.io/badge/Released-December%204%2C%202026-315b83)
 
----
+**Available now:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter)
+
+![Maverick Airport Engineering concept cover: an international airport at blue hour with passenger terminals, runways and ground transport](assets/readme/maverick-airport-engineering-cover.webp)
+
+*Maverick Airport Engineering — approved concept artwork. Visit the release listings for current package details.*
+
+## Published mods — v1.0.0
+
+Both mods are **live and public on mod.io**, released December 4, 2026.
+
+| Mod | Subscribe / download | Required mods |
+| --- | --- | --- |
+| **Maverick LAX 4-Runway Overpass Airport** | [mod.io · ID 6571407](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) | Transport Fever 3; no additional mod dependency |
+| **Maverick Air Cargo Adapter** | [mod.io · ID 6571423](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) | Maverick LAX 4-Runway Overpass Airport **and** [Air Cargo Specialization by NewBread_](https://mod.io/g/transportfever3/m/air-cargo-specialization) |
+
+### Maverick LAX 4-Runway Overpass Airport
+
+An LAX-inspired modular international airport with a unified construction, North and South airfield complexes, and ground traffic passing beneath the airfield.
+
+- **Four operational parallel runways** using Dual-Airfield routing: North 24L/24R and South 25L/25R.
+- A **1,000 m Central Terminal Area spine** with **24+ modular terminal slots** for airport expansion.
+- Dual West cross-field taxiways and approach lights on all four runways.
+- A **Large Street underpass at −14 m**, separating road vehicles from level airfield operations.
+- An optional widened, electrified **World Way Horseshoe**, with an open center island for separately placed vanilla modular bus and tram stations.
+- Built-in **1x–4x pre-placement Station & Depot Range** options.
+- A strict **one-depot cap per airport**.
+- Native module pricing and balanced construction and operating costs.
+
+The release QA record includes live four-runway traffic, simultaneous road/air operations, bus-station placement and active bus traffic, cargo integration, and save/reload persistence. See the [v1.0.0 pre-release verification](https://github.com/caleadfooter/TF3/issues/17#issuecomment-7410495051) for the tested configuration and scope.
+
+### Maverick Air Cargo Adapter
+
+A companion compatibility mod connecting the released airport to **Air Cargo Specialization**, including Goods, Flatbed, Liquid and Bulk specialization.
+
+The adapter requires the airport and the separately installed original specialization mod by **NewBread_**. It does not replace that upstream project. Original creator attribution and dependency links remain part of the release documentation.
+
+### Getting started
+
+1. Subscribe to the [airport on mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport), or find it in TF3's Mod Hub.
+2. For cargo specialization, also subscribe to [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) and the [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter).
+3. Enable the chosen mods and their required dependencies in your game configuration. Begin with a duplicate test save and keep existing saves backed up.
+4. Choose the airport's range and layout options before placement, then expand through the native construction configuration tools. The one-depot limit prevents adding a second depot.
+
+Use the mod.io listings for published downloads. The [operating manual](https://github.com/caleadfooter/TF3/issues/12) remains a separate documentation project.
 
 ## Our mission
 
@@ -19,7 +58,31 @@ Maverick Engineering develops modular transportation infrastructure and logistic
 
 We prioritize functional infrastructure, balanced economics, realistic operations, and compatibility with the game's underlying mechanics.
 
-## Active development
+## Darkstar flight test program
+
+**Current release milestone: v1.0.0 — published December 4, 2026.**
+
+The [Option C / Phase 2 QA record](https://github.com/caleadfooter/TF3/issues/17) documents the progression from the MAE 0.6.0 baseline and isolated experiments to the released LAX airport.
+
+| Release check | Recorded result |
+| --- | --- |
+| LAX airport placement and external road portal connections | PASS |
+| Native traffic across all four runways in Dual-Airfield mode | PASS — tested with 10 Lockheed Constellations |
+| Large Street underpass with simultaneous road and air traffic | PASS |
+| Vanilla modular bus-station placement and active traffic in the horseshoe | PASS |
+| LAX Air Cargo Adapter integration | PASS |
+| Save/reload persistence of layout, routing and modular configuration | PASS |
+
+Evidence: [T4/T5 in-game results](https://github.com/caleadfooter/TF3/issues/17#issuecomment-7406737104), [final QA verification](https://github.com/caleadfooter/TF3/issues/17#issuecomment-7410378531), [pre-release disposition](https://github.com/caleadfooter/TF3/issues/17#issuecomment-7410495051), and [live release confirmation](https://github.com/caleadfooter/TF3/issues/17#issuecomment-7411680111).
+
+Historical single-airfield runway probes and earlier prototype failures remain part of the engineering record. They are kept separate from the later Dual-Airfield release results.
+
+<details>
+<summary><strong>Historical development objectives and Flight Tests 002–004</strong></summary>
+
+The following checkpoint is retained for project history. Its architecture decisions, FAIL results and pending tests refer to the earlier prototype builds, not the v1.0.0 release status above.
+
+### Original development objectives and architecture checkpoint
 
 ### Maverick Airport Engineering (MAE)
 
@@ -42,9 +105,9 @@ An independent airport and heliport development project inspired by the scale an
 
 A companion project intended to integrate airport cargo specialization with Maverick infrastructure, including Goods, Flatbed, Liquid and Bulk categories. Compatibility and operational behavior require further validation.
 
-## Darkstar flight test program
+### Earlier Darkstar flight tests
 
-**Latest test cycle: Prototype 0.4 | Darkstar Flight Test 004**
+**Historical checkpoint: Prototype 0.4 | Darkstar Flight Test 004**
 
 Prototype 0.3 and 0.4 testing continued to encounter third-runway placement rejection. The exact installed correction revision for the latest attempt remains unconfirmed. Option B is the approved next engineering direction; no operational validation or public release is claimed.
 
@@ -72,20 +135,39 @@ Prototype 0.3 and 0.4 corrective research followed this checkpoint. The table be
 
 [Darkstar Flight Test 002 — master functional test tracker (Prototype 0.2)](https://github.com/caleadfooter/TF3/issues/13)
 
-The tracker records all 42 functional test cases, individual results, supporting findings and links to the engineering defects. Consult the live tracker for current status; pending tests are not verified functionality.
+The tracker records all 42 functional test cases, individual results, supporting findings and links to the engineering defects. This retired tracker preserves its original build-specific status; current release evidence is linked above.
 
-### Active engineering register
+</details>
 
-| ID | Engineering issue |
-| --- | --- |
-| MAE-001 | [Expander compatibility](https://github.com/caleadfooter/TF3/issues/1) |
-| MAE-002 | [Remove default helipads; provide optional modules](https://github.com/caleadfooter/TF3/issues/2) |
-| MAE-003 | [Correct uniform $5.4M module pricing](https://github.com/caleadfooter/TF3/issues/3) |
-| MAE-004 | [Runway construction and integrated dual-airport architecture](https://github.com/caleadfooter/TF3/issues/4) |
-| MAE-005 | [Validate modular placement, routing and textures](https://github.com/caleadfooter/TF3/issues/5) |
-| MAE-006 | [Airport perimeter fencing and functional land reservation](https://github.com/caleadfooter/TF3/issues/6) |
+### Engineering issue history
 
-[View the live engineering issue register](https://github.com/caleadfooter/TF3/issues)
+The original MAE-001 through MAE-006 records are closed; their findings and individual closure dispositions remain available in the issue tracker.
+
+| ID | Engineering record | State |
+| --- | --- | --- |
+| MAE-001 | [Expander compatibility](https://github.com/caleadfooter/TF3/issues/1) | Closed |
+| MAE-002 | [Remove default helipads; provide optional modules](https://github.com/caleadfooter/TF3/issues/2) | Closed |
+| MAE-003 | [Correct uniform $5.4M module pricing](https://github.com/caleadfooter/TF3/issues/3) | Closed |
+| MAE-004 | [Multi-runway construction and operational routing](https://github.com/caleadfooter/TF3/issues/4) | Closed |
+| MAE-005 | [Modular placement, routing and textures](https://github.com/caleadfooter/TF3/issues/5) | Closed |
+| MAE-006 | [Optional land reservation and perimeter fencing](https://github.com/caleadfooter/TF3/issues/6) | Closed |
+
+The closed [Flight Test 002 tracker](https://github.com/caleadfooter/TF3/issues/13) and [DFT006 tracker](https://github.com/caleadfooter/TF3/issues/16) preserve their original build-specific records. Issue closure alone does not imply every historical objective became a shipped feature; consult each disposition and the published package description.
+
+[Browse issues and report a bug](https://github.com/caleadfooter/TF3/issues) · [Current roadmap and open work](https://github.com/caleadfooter/TF3/issues?q=is%3Aissue%20is%3Aopen)
+
+When reporting a problem, include the mod version, TF3 build, enabled dependencies, steps to reproduce, and whether it occurs in a duplicate save. Remove personal information from any shared logs.
+
+## Source and engineering archives
+
+Development source, testbeds, packaging and supporting documents are on the [Option C development branch](https://github.com/caleadfooter/TF3/tree/option-c-0.6.0).
+
+- [Source and development files](https://github.com/caleadfooter/TF3/tree/option-c-0.6.0)
+- [Archived release packages and checksums](https://github.com/caleadfooter/TF3/tree/option-c-0.6.0/releases)
+- [Development test matrix and limitations](https://github.com/caleadfooter/TF3/blob/option-c-0.6.0/TEST_MATRIX_AND_LIMITATIONS.md)
+- [Build and package notes](https://github.com/caleadfooter/TF3/blob/option-c-0.6.0/BUILD_AND_PACKAGE.md)
+
+Development snapshots retain their original tested/staged folder labels and historical notes. Use the version-specific QA record and mod.io listing to identify published functionality.
 
 ## Up Next — Research & Development
 
@@ -101,6 +183,8 @@ Future projects are documented here so ideas are preserved without interrupting 
 | R&D-006 | [Operating manual](https://github.com/caleadfooter/TF3/issues/12) | Verified user instructions, construction procedures and troubleshooting. |
 | R&D-007 | [Custom transportation subsidies](https://github.com/caleadfooter/TF3/issues/14) | Objective-based transportation incentives, including a proposed Mach 10 Burger contract. |
 | R&D-008 | [Maverick Burger Distribution Center](https://github.com/caleadfooter/TF3/issues/15) | Regional restaurant supply hub with Workers, Tools and Machines boosters and branded multi-compartment delivery vehicles. |
+
+Also planned: an original **LAX Theme Building-inspired landmark** for the World Way center island. Roadmap entries describe future work; they are separate from the current downloadable packages.
 
 ## Engineering standards
 
@@ -127,25 +211,25 @@ Maverick Engineering appreciates the work of the Transport Fever 3 modding commu
 
 | Creator | Original project | Role in Maverick Engineering |
 | --- | --- | --- |
-| **[NewBread_](https://mod.io/g/transportfever3/u/modiouseraeerux)** | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (mod.io ID 6526800) | Upstream cargo specialization integration for Maverick Air Cargo Adapter; operational compatibility is still being validated. |
+| **[NewBread_](https://mod.io/g/transportfever3/u/modiouseraeerux)** | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (mod.io ID 6526800) | Original cargo specialization system used by Maverick Air Cargo Adapter; installed separately as a required dependency. |
 | **[QQxiaoshui-2](https://mod.io/g/transportfever3/u/qqxiaoshui-2)** | [QQ's large Airports](https://mod.io/g/transportfever3/m/qqs-large-airports#description) (mod.io ID 6446502); [QQ's new Terminals](https://mod.io/g/transportfever3/m/qqs-new-terminals#description) (mod.io ID 6466183) | Airport construction and modular terminal research references; not declared runtime dependencies. |
-| **[SylvesterSezer](https://mod.io/g/transportfever3/u/sylvestersezer)** | [Road&Rail Station Expander](https://mod.io/g/transportfever3/m/road-station-expander-available-in-14-languages) (mod.io ID 6450506) | Compatibility target for station expansion; airport integration remains an open engineering issue. |
+| **[SylvesterSezer](https://mod.io/g/transportfever3/u/sylvestersezer)** | [Road&Rail Station Expander](https://mod.io/g/transportfever3/m/road-station-expander-available-in-14-languages) (mod.io ID 6450506) | Historical station-expansion compatibility research reference; not a required dependency of the released airport. |
 | **[Urban Games](https://www.urbangames.com/)** | Transport Fever 3 | Game developer; base game, vanilla infrastructure and underlying modding framework. |
 | **[Paradox Interactive](https://www.paradoxinteractive.com/)** | [Transport Fever 3](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/paradox-interactive-to-publish-urban-games-transport-fever-3-in-2026) | Game publisher. |
 
 ### Attribution and compatibility audit
 
-- The local development workspace will be audited for every external code reference, model, texture, script and required dependency. This acknowledgment list is preliminary, not a complete software bill of materials.
+- Maintain an attribution inventory for external code references, models, textures, scripts and dependencies. This acknowledgment list identifies upstream projects and research references; it is not a complete software bill of materials.
 - Distinguish actual dependencies or reused assets from research references and mods installed for compatibility testing. Credit does not establish endorsement, collaboration, licensing permission or verified compatibility.
-- Before any public release, verify the original creator names, upstream links, applicable licenses and redistribution permissions, and include required notices in the packages and documentation.
+- For each release and update, verify original creator names, upstream links, applicable licenses and redistribution permissions, and include required notices in the packages and documentation.
 
 Thank you to the creators who share their work and make the Transport Fever community possible.
 
 ## Project status & attribution
 
-This public repository serves as the Maverick Engineering technical portfolio and development record. It showcases project planning, concept artwork, engineering requirements, issue tracking, quality assurance and the development roadmap.
+This public repository is the Maverick Engineering project front page, technical portfolio, engineering record and development roadmap. The v1.0.0 airport and adapter are distributed through the linked mod.io listings; development source and archived packages are available on the linked Option C branch.
 
-Experimental source code and game files are maintained separately from this public portfolio. Public visibility does not constitute an open-source software release. Features described as objectives are not promises of engine support or completed functionality. Public software distribution, installation packages and licensing terms have not yet been established.
+Public source visibility does not itself grant an open-source license or permission to redistribute third-party material. Follow the applicable package, asset and upstream licensing terms.
 
 Transport Fever 3 and any referenced third-party projects remain the property of their respective rights holders. Maverick Engineering is an independent community development project and is not affiliated with the game's developer or the operators of real-world airports. Third-party references are for compatibility or design inspiration; redistribution requires appropriate authorization.
 
