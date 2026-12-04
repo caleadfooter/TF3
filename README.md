@@ -171,7 +171,7 @@ Development snapshots retain their original tested/staged folder labels and hist
 
 ## Up Next — Research & Development
 
-Future projects are documented here so ideas are preserved without interrupting active engineering. These are deferred until the core airport and heliport framework is validated and the next project is authorized.
+Following the v1.0.0 release, planned enhancements and future projects are tracked below. Develop one project at a time; implementation and validation are recorded in each issue.
 
 | ID | Project | Scope |
 | --- | --- | --- |
@@ -183,8 +183,9 @@ Future projects are documented here so ideas are preserved without interrupting 
 | R&D-006 | [Operating manual](https://github.com/caleadfooter/TF3/issues/12) | Verified user instructions, construction procedures and troubleshooting. |
 | R&D-007 | [Custom transportation subsidies](https://github.com/caleadfooter/TF3/issues/14) | Objective-based transportation incentives, including a proposed Mach 10 Burger contract. |
 | R&D-008 | [Maverick Burger Distribution Center](https://github.com/caleadfooter/TF3/issues/15) | Regional restaurant supply hub with Workers, Tools and Machines boosters and branded multi-compartment delivery vehicles. |
+| R&D-009 | [LAX Theme Building-inspired landmark](https://github.com/caleadfooter/TF3/issues/18) | Optional original landmark for the World Way center island; verify footprint, pedestrian access and compatibility with airport and ground transport operations. |
 
-Also planned: an original **LAX Theme Building-inspired landmark** for the World Way center island. Roadmap entries describe future work; they are separate from the current downloadable packages.
+Roadmap entries describe future work and are separate from the current downloadable packages.
 
 ## Engineering standards
 
