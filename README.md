@@ -7,7 +7,7 @@
 ![Version](https://img.shields.io/badge/Version-1.0.0-315b83)
 ![Released](https://img.shields.io/badge/Released-December%204%2C%202026-315b83)
 
-**Available now:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter)
+**Available now:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) · [@maverick-mach10](https://mod.io/u/maverick-mach10)
 
 ![Maverick Airport Engineering concept cover: an international airport at blue hour with passenger terminals, runways and ground transport](assets/readme/maverick-airport-engineering-cover.webp)
 
@@ -213,8 +213,7 @@ Maverick Engineering appreciates the work of the Transport Fever 3 modding commu
 | Creator | Original project | Role in Maverick Engineering |
 | --- | --- | --- |
 | **[NewBread_](https://mod.io/g/transportfever3/u/modiouseraeerux)** | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (mod.io ID 6526800) | Original cargo specialization system used by Maverick Air Cargo Adapter; installed separately as a required dependency. |
-| **[QQxiaoshui-2](https://mod.io/g/transportfever3/u/qqxiaoshui-2)** | [QQ's large Airports](https://mod.io/g/transportfever3/m/qqs-large-airports#description) (mod.io ID 6446502); [QQ's new Terminals](https://mod.io/g/transportfever3/m/qqs-new-terminals#description) (mod.io ID 6466183) | Airport construction and modular terminal research references; not declared runtime dependencies. |
-| **[SylvesterSezer](https://mod.io/g/transportfever3/u/sylvestersezer)** | [Road&Rail Station Expander](https://mod.io/g/transportfever3/m/road-station-expander-available-in-14-languages) (mod.io ID 6450506) | Historical station-expansion compatibility research reference; not a required dependency of the released airport. |
+| **[marangg](https://mod.io/g/transportfever3/u/marangg)** | [Cargo & Passenger Station Range](https://mod.io/g/transportfever3/m/2x-cargo-station-range#description) | Range expander mod utilized and adapted into MAE's built-in 1x–4x Station & Depot Range multiplier. |
 | **[Urban Games](https://www.urbangames.com/)** | Transport Fever 3 | Game developer; base game, vanilla infrastructure and underlying modding framework. |
 | **[Paradox Interactive](https://www.paradoxinteractive.com/)** | [Transport Fever 3](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/paradox-interactive-to-publish-urban-games-transport-fever-3-in-2026) | Game publisher. |
 
@@ -228,7 +227,7 @@ Thank you to the creators who share their work and make the Transport Fever comm
 
 ## Project status & attribution
 
-This public repository is the Maverick Engineering project front page, technical portfolio, engineering record and development roadmap. The v1.0.0 airport and adapter are distributed through the linked mod.io listings; development source and archived packages are available on the linked Option C branch.
+This public repository is the Maverick Engineering project front page, technical portfolio, engineering record and development roadmap. The v1.0.0 airport and adapter are distributed through the linked mod.io listings ([@maverick-mach10](https://mod.io/u/maverick-mach10)); development source and archived packages are available on the linked Option C branch.
 
 Public source visibility does not itself grant an open-source license or permission to redistribute third-party material. Follow the applicable package, asset and upstream licensing terms.
 
