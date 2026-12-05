@@ -31,7 +31,7 @@ An LAX-inspired modular international airport with a unified construction, North
 - Dual West cross-field taxiways and approach lights on all four runways.
 - A **Large Street underpass at −14 m**, separating road vehicles from level airfield operations.
 - An optional widened, electrified **World Way Horseshoe**, with an open center island for separately placed vanilla modular bus and tram stations.
-- Built-in **1x–4x pre-placement Station & Depot Range** options.
+- Built-in **1x–4x Station & Depot Range** options. In v1.1.0, range and World Way Infield can also be changed through **Configure**.
 - A strict **one-depot cap per airport**.
 - Native module pricing and balanced construction and operating costs.
 
@@ -51,6 +51,12 @@ The adapter requires the airport and the separately installed original specializ
 4. Choose the airport's range and layout options before placement, then expand through the native construction configuration tools. The one-depot limit prevents adding a second depot.
 
 - **[Official Operating Manual (mod.io Guide)](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual)** — Pre-placement settings, 4-runway ATC setup, Large Street underpass, and World Way Bus & Tram station walkthrough
+
+## Airport v1.1.0 update
+
+The updated [operating manual](docs/mae_lax_4r_overpass_1/operating-manual.md) and [printable PDF](docs/mae_lax_4r_overpass_1/Maverick_LAX_4R_Operating_Manual.pdf) are published here. The airport update adds all-climate concrete paving, refreshed icons, **World Way Infield** (`Clear Trees` / `Buildable`), and post-placement **Station & Depot Range** controls.
+
+**Distribution status:** v1.1.0 is prepared for mod.io upload; the existing live listings above remain the download authority. See the [release notes and publication checklist](docs/mae_lax_4r_overpass_1/release-v1.1.0.md). The adapter is unchanged.
 
 ## Our mission
 
