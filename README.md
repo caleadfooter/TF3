@@ -11,7 +11,7 @@
 
 ![Maverick Airport Engineering concept cover: an international airport at blue hour with passenger terminals, runways and ground transport](assets/readme/maverick-airport-engineering-cover.webp)
 
-*Maverick Airport Engineering — approved concept artwork. Visit the release listings for current package details.*
+*Maverick Airport Engineering (MAE) — approved concept artwork. Visit the release listings for current package details.*
 
 ## Published mods
 
