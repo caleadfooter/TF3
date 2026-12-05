@@ -24,7 +24,7 @@ Status: prepared for mod.io upload. This page does not confirm mod.io publicatio
 - Rebuilt PDF: 5 pages, 12 link annotations, 5 unique web destinations; no Google search redirects.
 - HUD-free 1920 × 1080 in-game screenshot located and included on PDF cover.
 - Earlier live four-runway and save/reload evidence remains in [Issue #17](https://github.com/caleadfooter/TF3/issues/17).
-- New range/infield controls were reported visible in the supplied conversation. A complete new v1.1.0 operational/save-reload regression has not been independently run here.
+- New range/infield controls were reported visible in the supplied conversation. On December 5, the user additionally confirmed the range slider works in-game. A complete new v1.1.0 operational/save-reload regression has not been independently run here.
 - Dimmed specialization icons still allowed placement in the reported layout; actual cargo transfers must be verified separately.
 - Roughly 1,150 × 1,150 m is planning guidance, not a certified maximum developed envelope for every attached module. Source terrain face with World Way enabled: X −560..540 m, Y −424..424 m; road ramp centerlines extend to Y ±560 m. Additional facilities and road widths require clearance.
 
@@ -43,3 +43,15 @@ Status: prepared for mod.io upload. This page does not confirm mod.io publicatio
 
 ## Rollback
 Keep the previously published v1.0.0 archive and a duplicate pre-update save. If a regression occurs, select the prior package through the existing mod.io listing or restore it through the normal staging workflow. Do not overwrite vanilla files, create duplicate enabled copies or remove the airport mod from a save containing its constructions. No live game installation was changed during this preparation.
+
+## mod.io changelog — ready to paste
+
+### Version 1.1.0
+- Added self-contained, all-climate sand-beige concrete paving for terminal aprons, the World Way plaza and west approach pads; runway medians remain grass.
+- Refreshed airport construction icons.
+- Added World Way Infield options: Clear Trees (default) clears vegetation on placement; Buildable opens the central plaza for standalone transit facilities and landmarks.
+- Enabled post-placement Station & Depot Range adjustment (1x–4x) through Configure, alongside World Way Infield. Range adjustment confirmed working in-game by the user.
+- Updated the official operating manual with current settings, cargo guidance, troubleshooting and a printable PDF link.
+- Preserved the airport's internal mod ID and dependency-free core. The optional Air Cargo Adapter still requires Air Cargo Specialization by NewBread_.
+
+Clear Trees may cause a placement collision over existing infield buildings; select Buildable for those layouts. Existing-save or west-edge vegetation may require Landscaping → Remove Vegetation.
