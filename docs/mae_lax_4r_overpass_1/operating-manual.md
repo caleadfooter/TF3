@@ -2,6 +2,8 @@
 
 **Maverick LAX 4-Runway Overpass Airport & Maverick Air Cargo Adapter · Transport Fever 3 · v1.1.0**
 
+**[Download printable manual (PDF)](https://github.com/caleadfooter/TF3/raw/refs/heads/main/docs/mae_lax_4r_overpass_1/Maverick_LAX_4R_Operating_Manual.pdf)**
+
 **Creator:** [Maverick_Mach10](https://mod.io/u/maverick-mach10) · **Source & Issues:** [https://github.com/caleadfooter/TF3](https://github.com/caleadfooter/TF3)
 
 * **Core Mod (Dependency-Free):** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport)
