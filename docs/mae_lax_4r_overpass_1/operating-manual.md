@@ -1,8 +1,8 @@
 # Maverick LAX 4-Runway Overpass Airport - Official Operating Manual
 
-**Maverick LAX 4-Runway Overpass Airport & Maverick Air Cargo Adapter � Transport Fever 3 � v1.1.0**
+**Maverick LAX 4-Runway Overpass Airport & Maverick Air Cargo Adapter · Transport Fever 3 · v1.1.0**
 
-**Creator:** [Maverick_Mach10](https://mod.io/u/maverick-mach10) � **Source & Issues:** [https://github.com/caleadfooter/TF3](https://github.com/caleadfooter/TF3)
+**Creator:** [Maverick_Mach10](https://mod.io/u/maverick-mach10) · **Source & Issues:** [https://github.com/caleadfooter/TF3](https://github.com/caleadfooter/TF3)
 
 * **Core Mod (Dependency-Free):** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport)
 
@@ -40,11 +40,11 @@ Inspired by Los Angeles International Airport (LAX), **Maverick LAX 4-Runway Ove
 
 | Setting | Options | Recommended | What It Does | 
 | ----- | ----- | ----- | ----- | 
-| **LAX World Way** | `On` � `Off` | `On` | Enables the electrified central World Way Horseshoe loop, inward transit snap stubs, and dual West cross-field taxiways. | 
-| **Runway Ops** | `4 Runways` � `Single Hub` | `4 Runways` | Runs North (24L/24R) and South (25R/25L) as independent Dual Airfields inside one unified airport so ATC dispatches live traffic onto all 4 runways. | 
-| **Station & Depot Range** | `1x` � `1.5x` � `2x` � `3x` � `4x` | `2x-4x` | Scales station catchment and hangar maintenance radius. Check actual coverage and transport access for nearby cities, harbors, and cargo warehouses. Adjustable before placement **and** afterwards via **Configure**. | 
-| **Underpass Depth** | `-12 m` � `-14 m` � `-16 m` | `-14 m` | Sets the vertical clearance of the Large Street tunnel beneath all 4 runways and World Way. | 
-| **World Way Infield** | `Clear Trees` � `Buildable` | `Buildable` | Controls the central horseshoe collider. `Buildable` (recommended) leaves the plaza open for transit hubs and landmarks; `Clear Trees` auto-clears infield vegetation on placement. Adjustable before placement **and** afterwards via **Configure**. | 
+| **LAX World Way** | `On` · `Off` | `On` | Enables the electrified central World Way Horseshoe loop, inward transit snap stubs, and dual West cross-field taxiways. | 
+| **Runway Ops** | `4 Runways` · `Single Hub` | `4 Runways` | Runs North (24L/24R) and South (25R/25L) as independent Dual Airfields inside one unified airport so ATC dispatches live traffic onto all 4 runways. | 
+| **Station & Depot Range** | `1x` · `1.5x` · `2x` · `3x` · `4x` | `2x-4x` | Scales station catchment and hangar maintenance radius. Check actual coverage and transport access for nearby cities, harbors, and cargo warehouses. Adjustable before placement **and** afterwards via **Configure**. | 
+| **Underpass Depth** | `-12 m` · `-14 m` · `-16 m` | `-14 m` | Sets the vertical clearance of the Large Street tunnel beneath all 4 runways and World Way. | 
+| **World Way Infield** | `Clear Trees` · `Buildable` | `Buildable` | Controls the central horseshoe collider. `Buildable` (recommended) leaves the plaza open for transit hubs and landmarks; `Clear Trees` auto-clears infield vegetation on placement. Adjustable before placement **and** afterwards via **Configure**. | 
 
 ### Important Difference: `Clear Trees` vs. `Buildable`
 
