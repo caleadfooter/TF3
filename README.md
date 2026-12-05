@@ -150,7 +150,7 @@ Maverick Engineering appreciates the work of the Transport Fever 3 modding commu
 | Creator | Original project | Role in Maverick Engineering |
 | --- | --- | --- |
 | **[NewBread_](https://mod.io/g/transportfever3/u/modiouseraeerux)** | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (mod.io ID 6526800) | Original cargo specialization system used by Maverick Air Cargo Adapter; installed separately as a required dependency. |
-| **[marangg](https://mod.io/g/transportfever3/u/marangg)** | [Cargo & Passenger Station Range](https://mod.io/g/transportfever3/m/2x-cargo-station-range#description) | Range expander mod utilized and adapted into MAE's built-in 1x–4x Station & Depot Range multiplier. |
+| **[marangg](https://mod.io/g/transportfever3/u/marangg)** | [Cargo & Passenger Station Range](https://mod.io/g/transportfever3/m/2x-cargo-station-range#description) (mod.io ID **6415575**) | Range expander mod utilized and adapted into MAE's built-in 1x–4x Station & Depot Range multiplier. |
 | **[Urban Games](https://www.urbangames.com/)** | Transport Fever 3 | Game developer; base game, vanilla infrastructure and underlying modding framework. |
 | **[Paradox Interactive](https://www.paradoxinteractive.com/)** | [Transport Fever 3](https://www.paradoxinteractive.com/media/press-releases/paradox-interactive/paradox-interactive-to-publish-urban-games-transport-fever-3-in-2026) | Game publisher. |
 
