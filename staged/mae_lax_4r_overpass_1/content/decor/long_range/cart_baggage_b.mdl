@@ -1,0 +1,75 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 2.18415, 0.675177, 1.36817, },
+			bbMin = { -1.22333, -0.675177, 0.000291198, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 1.70374, 0.675177, 0.683939, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							children = {
+								{ 
+									children = {
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/baggage_cart_w1_lod0.msh",
+											name = "baggage_cart_w1",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -3.57628e-07, 0, 0.180616, 1, },
+										},
+									},
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+									mesh = "::/assets/stations/air/luggage/msh/baggage_cart_bogie_lod0.msh",
+									name = "baggage_cart_bogie",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.985035, 0, 0, 1, },
+								},
+								{ 
+									children = {
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/baggage_cart_w1_lod0.msh",
+											name = "baggage_cart_w1_2",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.83155, 0, 0.180616, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/baggage_cart_door_lod0.msh",
+											name = "baggage_cart_door",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.659275, 0.461488, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/baggage_cart_door_lod0.msh",
+											name = "baggage_cart_door_2",
+											transf = { 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, 0.659275, 0.461488, 1, },
+										},
+									},
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+									mesh = "::/assets/stations/air/luggage/msh/baggage_cart_body_lod0.msh",
+									name = "baggage_cart_body",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+							},
+							name = "cart_baggage_b_group",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 2000,
+			},
+		},
+		metadata = { },
+		version = 2,
+	}
+end

@@ -1,0 +1,105 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 2.91611, 0.964826, 1.52459, },
+			bbMin = { -1.91581, -0.962695, -0.00238383, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 2.41596, 0.96376, 0.763487, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							children = {
+								{ 
+									children = {
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_d1_lod0.msh",
+											name = "cargo_cart_d1",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.914605, -0.952524, 0.75, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_d1_lod0.msh",
+											name = "cargo_cart_d1_2",
+											transf = { -0.999999, 0.00116626, 0, 0, -0.00116626, -0.999999, 0, 0, 0, 0, 1, 0, -0.913471, 0.953589, 0.75, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_d2_lod0.msh",
+											name = "cargo_cart_d2",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.914605, -0.952524, 0.75, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_d2_lod0.msh",
+											name = "cargo_cart_d2_2",
+											transf = { -0.999999, 0.00116626, 0, 0, -0.00116626, -0.999999, 0, 0, 0, 0, 1, 0, 0.915737, 0.951455, 0.75, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_d_back_lod0.msh",
+											name = "cargo_cart_d_front",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.80727, 0, 0.710202, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_d_back_lod0.msh",
+											name = "cargo_cart_d_back",
+											transf = { -1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1, 0, -1.80727, 0, 0.710202, 1, },
+										},
+									},
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+									mesh = "::/assets/stations/air/luggage/msh/cargo_cart_lod0.msh",
+									name = "cargo_cart",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{ 
+									children = {
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_bogie_clutch_lod0.msh",
+											name = "cargo_cart_bogie_clutch",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.353715, 0, 0.447285, 1, },
+										},
+										{ 
+											materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+											mesh = "::/assets/stations/air/luggage/msh/cargo_cart_w1_lod0.msh",
+											name = "cargo_cart_w1",
+											transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -2.38419e-07, 0, 0.305741, 1, },
+										},
+									},
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+									mesh = "::/assets/stations/air/luggage/msh/cargo_cart_bogie_lod0.msh",
+									name = "cargo_cart_bogie",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1.37066, 0, 0, 1, },
+								},
+								{ 
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_b.mtl", },
+									mesh = "::/assets/stations/air/luggage/msh/cargo_cart_w1_lod0.msh",
+									name = "cargo_cart_w1_2",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -1.37065, 0, 0.305741, 1, },
+								},
+							},
+							name = "cargo_cart_b_group",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 2000,
+			},
+		},
+		metadata = { },
+		version = 2,
+	}
+end

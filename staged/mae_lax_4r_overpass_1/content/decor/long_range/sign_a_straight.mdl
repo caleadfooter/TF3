@@ -1,0 +1,47 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 0.617843, 0.183284, 1.07487, },
+			bbMin = { -0.617843, -0.183283, 0, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 0.617843, 0.183283, 0.537434, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "::/assets/stations/air/shared/mat/asset_set_01.mtl", },
+							mesh = "::/assets/stations/air/signs/msh/sign_a_straight_lod0.msh",
+							name = "sign_a_straight",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 2000,
+			},
+		},
+		metadata = { 
+			availability = { 
+				yearFrom = 1800,
+				yearTo = 1800,
+			},
+			cost = { 
+				price = 3000,
+			},
+			description = { 
+				icon = "/placeholders/generic.tga",
+				name = _("Taxi Signal"),
+			},
+		},
+		version = 2,
+	}
+end
