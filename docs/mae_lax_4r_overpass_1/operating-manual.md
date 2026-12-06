@@ -100,7 +100,7 @@ Inspired by Los Angeles International Airport (LAX), **Maverick LAX 4-Runway Ove
 
 After placing the airport, select it and click **Configure**:
 
-* **Add up to 24+ Terminals:** Fill all four terminal piers (North-West, North-East, South-West, South-East) on both sides of the central Large Street underpass corridor.
+* **Add up to 24+ Terminals:** Fill all four terminal piers (North-West, North-East, South-West, South-East) on both sides of the central Large Street underpass corridor. Every terminal module you add there brings its own taxiway stand board and apron ground support equipment with it, and demolishing the module takes them away again - see **Airside Detail & Apron Equipment** below.
 
 * **Add Approach Lights to All 4 Runways:** Place approach-light modules at the approach ends of Runways **24R, 24L, 25R, and 25L**.
 
@@ -115,6 +115,8 @@ After placing the airport, select it and click **Configure**:
 ### Airside Detail & Apron Equipment
 
 The airport ships its own airfield dressing, so a fresh placement already reads as a working airport. All of it is vanilla Transport Fever 3 art: either referenced directly through `::/` paths, or reached through a thin mod-side model wrapper that points at the same `::/` mesh and material files. Nothing is copied from another mod and nothing has to be installed.
+
+> **Dynamic by module:** the stand boards and the apron ground support equipment are generated from the *occupied* terminal and hangar slots, not baked in at placement. Add a terminal module in **Configure** (up to 24+ across the four piers) and that stand's taxiway board and GSE appear in the same update; bulldoze the module and both disappear with it, leaving the apron and the taxiway shoulder clean. The boards and props are re-tested against the neighbouring stand every time, so a pair of stands that ends up with less than 3 m of shoulder goes without a board rather than putting one on the taxilane.
 
 * **Windsocks** stand on the grass strip between each parallel taxiway and its runway, two per campus.
 
