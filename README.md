@@ -4,8 +4,8 @@
 **Build the foundation. Expand with purpose. Keep the network moving.**
 
 ![Public release](https://img.shields.io/badge/Public%20release-Live-brightgreen)
-![Airport version](https://img.shields.io/badge/Airport-1.1.1-315b83)
-![Released](https://img.shields.io/badge/Released-December%205%2C%202026-315b83)
+![Airport version](https://img.shields.io/badge/Airport-1.1.2-315b83)
+![Released](https://img.shields.io/badge/Released-December%208%2C%202026-315b83)
 
 **Available now:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) · [Official Operating Manual](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual) · [@maverick-mach10](https://mod.io/u/maverick-mach10)
 
@@ -15,62 +15,65 @@
 
 ## Published mods
 
-Both mods are **live and public on mod.io**. First released December 4, 2026; the airport is now at **v1.1.1** (released December 5, 2026) and the optional adapter remains at **v1.0.0**. Use each listing for its current downloadable version.
+The airport is **live and public on mod.io** at **v1.1.2** (revision 4, released December 8, 2026). The former standalone **Maverick Air Cargo Adapter** is now **retired (v1.1.0, revision 16)** as a no-op legacy stub — its Air Cargo Specialization integration is built directly into the airport mod from v1.1.2 onwards. Use each listing for its current downloadable version.
 
 | Mod | Subscribe / download | Required mods |
 | --- | --- | --- |
-| **Maverick LAX 4-Runway Overpass Airport** | [mod.io · ID 6571407](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) | Transport Fever 3; no additional mod dependency |
-| **Maverick Air Cargo Adapter** | [mod.io · ID 6571423](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) | Maverick LAX 4-Runway Overpass Airport **and** [Air Cargo Specialization by NewBread_](https://mod.io/g/transportfever3/m/air-cargo-specialization) |
+| **Maverick LAX 4-Runway Overpass Airport** | [mod.io · ID 6571407](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) | Transport Fever 3; no required mod dependencies ([Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) and Advanced Maintenance `6468560` are optional) |
+| **Maverick Air Cargo Adapter (Retired)** | [mod.io · ID 6571423](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) | None — empty no-op legacy stub kept for existing saves; unsubscribe whenever convenient |
 
 ### Maverick LAX 4-Runway Overpass Airport
 
-An LAX-inspired modular international airport with a unified construction, North and South airfield complexes, and ground traffic passing beneath the airfield.
+An LAX-inspired modular international airport with a unified construction, North and South airfield complexes, ground traffic passing beneath the airfield, built-in Air Cargo Specialization support, and the standalone **Maverick LAX Helicopter Depot**.
 
-**Author:** [Maverick_Mach10](https://mod.io/u/maverick-mach10) · **Latest release:** v1.1.1 (December 5, 2026)
+**Author:** [Maverick_Mach10](https://mod.io/u/maverick-mach10) · **Latest release:** v1.1.2, revision 4 (December 8, 2026)
 
-- **Four operational parallel runways** using Dual-Airfield routing: North 24L/24R and South 25L/25R.
+- **Four operational parallel runways** using Dual-Airfield routing, with placement-only **Landing Direction** (`Left` default: North 06R landing / 06L take-off, South 07L landing / 07R take-off; `Right`: North 24L landing / 24R take-off, South 25R landing / 25L take-off).
 - A **1,000 m Central Terminal Area spine** with **24+ modular terminal slots** for airport expansion.
-- Dual West cross-field taxiways and approach lights on all four runways.
-- A **Large Street underpass at −14 m**, separating road vehicles from level airfield operations.
-- An optional widened, electrified **World Way Horseshoe**. Set **World Way Infield = Buildable** for separately placed vanilla modular bus and tram stations; **Clear Trees** clears vegetation and keeps the central collider active.
-- **Six airport settings** (alphabetical): **LAX World Way**, **Runway Ops** and **Underpass Depth** lock at placement; **Perimeter Fence**, **Station & Depot Range** (`1x`–`4x`) and **World Way Infield** stay adjustable afterwards through **Configure**.
+- Dual West cross-field taxiways, full-length parallel taxiways, and a single Configure approach-light icon (vanilla Era B before 1980, vanilla Era C from 1980).
+- A **Large Street underpass at −14 m** (`-12 m` or `-16 m` by setting), separating road vehicles from level airfield operations.
+- An electrified **World Way Horseshoe** with an **always-open World Way Infield** (no plaza collider and no infield setting), ready for vanilla Bus & Tram stations or the standalone Helicopter Depot.
+- **Standalone Maverick LAX Helicopter Depot** under Air buildings: vanilla heliport hangar (capacity 5, 800 m catchment) + H pad for helicopter launch/recall + integrated Road Station for maintenance supply trucks (works standalone; optional Advanced Maintenance `6468560` adds live supply-stock bonuses).
+- **Built-in Air Cargo Specialization support:** enable [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (`6526800`) beside the airport for cargo utility modules and 200% cargo-class transfer speeds — no separate adapter mod or load order required.
+- **Five airport settings** (alphabetical): **Landing Direction**, **LAX World Way**, **Runway Ops**, and **Underpass Depth** lock at placement; **Station & Depot Range** (`1x`–`4x`) stays adjustable afterwards through **Configure**.
 - **All-climate sand-beige concrete apron paving** across the terminal aprons, World Way plaza and west approach pads, generated by the construction itself through `groundFaces` — no external texture to install — while the runway medians stay grass.
-- **Vanilla 4 m metal perimeter fence** around the airport boundary, with gates left open where World Way enters and leaves and where each runway's approach lights cross the perimeter. Purely visual: it never collides and never blocks a road.
+- **Continuous vanilla 4 m metal perimeter fence**, always on, around the airport boundary, along both World Way curbs, and around the full 79-chord west U-turn arc, with gates left open at World Way and the four approach-light corridors.
 - **Airside lighting, signage and apron equipment:** PAPI banks and runway end lights, green taxiway centreline lights on the painted yellow line, windsocks on both campuses, and **dynamic per-stand taxiway signage** — location boards at every runway turnoff, at the cross-field junctions and on the stub shoulder of every occupied terminal or hangar stand (up to 24 stands), added and removed automatically as terminals are placed or demolished in **Configure**.
-- **Apron details and ground-support equipment (GSE):** yellow hold-short guard-light pairs before every runway entrance, apron lamps, four airfield floodlight masts, and baggage trains, passenger stairs and cargo dollies staged beside the gates. All of it is vanilla meshes referenced through `::/` paths, so there are no new textures or dependencies.
+- **Apron details and ground-support equipment (GSE):** yellow hold-short guard-light pairs before every runway entrance, apron lamps, four airfield floodlight masts, and baggage trains, passenger stairs and cargo dollies staged beside the gates (with extended 2000 m draw distance on boards and carts). All vanilla meshes referenced through `::/` paths.
 - A strict **one-depot cap per airport**.
 - Native module pricing and balanced construction and operating costs.
 
-The release QA record includes live four-runway traffic, simultaneous road/air operations, bus-station placement and active bus traffic, cargo integration, and save/reload persistence. See the [v1.0.0 pre-release verification](https://github.com/caleadfooter/TF3/issues/17#issuecomment-7410495051) for the tested configuration and scope. v1.1.1 maintenance additions are covered by the current operating manual.
+The release QA record includes live four-runway traffic, simultaneous road/air operations, bus-station placement and active bus traffic, cargo integration, and save/reload persistence. See the [v1.0.0 pre-release verification](https://github.com/caleadfooter/TF3/issues/17#issuecomment-7410495051) for the baseline flight-test scope and [CHANGELOG.md](docs/mae_lax_4r_overpass_1/CHANGELOG.md) for v1.1.2 static and in-game verification results.
 
-### Maverick Air Cargo Adapter
+### Maverick Air Cargo Adapter (Retired)
 
-A companion compatibility mod connecting the released airport to **Air Cargo Specialization**, including Goods, Flatbed, Liquid and Bulk specialization.
+**Retired in v1.1.0 (revision 16):** this mod is now an empty no-op legacy stub. Its Air Cargo Specialization integration (Goods, Flatbed, Liquid, Bulk at 200% transfer speed) was merged directly into **Maverick LAX 4-Runway Overpass Airport v1.1.2**.
 
-The adapter requires the airport and the separately installed original specialization mod by **NewBread_**. It does not replace that upstream project. Original creator attribution and dependency links remain part of the release documentation.
+Existing saves that still have the adapter enabled keep loading cleanly without a missing-mod warning; players can unsubscribe whenever convenient. **Air Cargo Specialization** by **NewBread_** (`6526800`) remains a separately installed optional upstream mod.
 
 ### Getting started
 
 1. Subscribe to the [airport on mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport), or find it in TF3's Mod Hub.
-2. For cargo specialization, also subscribe to [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) and the [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter).
-3. Enable the chosen mods and their required dependencies in your game configuration. Begin with a duplicate test save and keep existing saves backed up.
-4. Choose the airport's layout before placement. Adjust **Perimeter Fence**, **Station & Depot Range** and **World Way Infield** later through **Configure**, and expand terminals through the native module tools. The one-depot limit prevents adding a second depot.
+2. For optional specialized air cargo, also subscribe to [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (`6526800`) — no separate adapter mod is needed. For optional Helicopter Depot supply-stock bonuses, subscribe to Advanced Maintenance (`6468560`).
+3. Enable the chosen mods in your game configuration. Begin with a duplicate test save and keep existing saves backed up.
+4. Choose **Landing Direction**, **LAX World Way**, **Runway Ops**, and **Underpass Depth** before placement. Adjust **Station & Depot Range** (`1x`–`4x`) later through **Configure**, and expand terminals through the native module tools. The one-depot limit prevents adding a second depot.
 
-- **[Official Operating Manual (mod.io Guide)](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual)** — v1.1.1 manual: Key Points (60-Second Quick Start), six settings, 4-runway ATC setup, Large Street underpass, and World Way Bus & Tram station walkthrough
-- **[Printable Operating Manual (PDF)](docs/mae_lax_4r_overpass_1/Maverick_LAX_4R_Operating_Manual.pdf)** — the same v1.1.1 manual as a printable PDF, maintained by **Maverick_Mach10**
+- **[Official Operating Manual (mod.io Guide)](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual)** — v1.1.2 manual: Key Points (60-Second Quick Start), five settings, 4-runway ATC setup, Large Street underpass, World Way Bus & Tram stations, and the standalone Helicopter Depot
+- **[Printable Operating Manual (PDF)](docs/mae_lax_4r_overpass_1/Maverick_LAX_4R_Operating_Manual.pdf)** — the same v1.1.2 manual as a printable PDF, maintained by **Maverick_Mach10**
 
-## Airport v1.1.1 update (December 5, 2026)
+## Airport v1.1.2 update (December 8, 2026)
 
-The updated [operating manual](docs/mae_lax_4r_overpass_1/operating-manual.md), including its **Key Points (60-Second Quick Start)**, and the [printable PDF](docs/mae_lax_4r_overpass_1/Maverick_LAX_4R_Operating_Manual.pdf) are published here.
+The updated [operating manual](docs/mae_lax_4r_overpass_1/operating-manual.md), [printable PDF](docs/mae_lax_4r_overpass_1/Maverick_LAX_4R_Operating_Manual.pdf), and [changelog](docs/mae_lax_4r_overpass_1/CHANGELOG.md) are published here.
 
-v1.1.1 adds:
+v1.1.2 adds and fixes:
 
-- **Concrete apron paving** — all-climate sand-beige concrete across the terminal aprons, World Way plaza and west approach pads, generated by the construction through `groundFaces`; the parallel runway medians stay grass.
-- **Perimeter fence** — the vanilla 4 m metal fence panel around the boundary, gated at the two World Way mouths and the four approach-light corridors, plus the new **Perimeter Fence** (`On` | `Off`) setting that brings the airport to **six settings**; it stays adjustable live in **Configure**.
-- **Dynamic per-stand taxiway signage** — location boards at every runway turnoff, cross-field junction and occupied terminal/hangar stand (up to 24), created and removed automatically as modules change in **Configure**.
-- **Airside decor and GSE** — PAPI and runway end lights, green taxiway centreline lights, windsocks, hold-short guard lights, apron lamps, four floodlight masts, and baggage trains, passenger stairs and cargo dollies beside the gates; all vanilla `::/` meshes, no new dependencies.
+- **Maverick LAX Helicopter Depot** — standalone Air buildings construction with the vanilla heliport hangar, an H pad for helicopter launch/recall, an integrated Road Station for supply trucks, and custom isometric 3D `.tga` icons. Fits inside the World Way horseshoe and snaps to a road.
+- **Built-in Air Cargo Specialization support** — merges and retires `maverick_air_cargo_adapter_1` (now a no-op legacy stub at v1.1.0, rev 16). Cargo utility modules appear automatically when `6526800` is active, with 200% loading/unloading speed and zero hard dependencies.
+- **Placement-only `Landing Direction` (`Left` | `Right`)** and a single Configure approach-light icon (vanilla Era B before 1980, Era C from 1980).
+- **Always-open World Way Infield** and **always-on continuous perimeter fence** (including both World Way curbs and the full 79-chord west U-turn arc); temporary test toggles removed.
+- **Clean street graph & zero LAX resource warnings** — removed overlapping West cross-field links, dangling connectors, and false red slot-collision markers; qualified vanilla landing-module model and ground-texture paths to `::/` in `terminateConstructionHook` (verified in-game: 0 LAX warnings and 0 `ProposalData` errors in `stdout.txt`).
 
-These build on v1.1.0's all-climate paving, **World Way Infield** (`Clear Trees` | `Buildable`), and post-placement **Station & Depot Range** controls. The v1.1.1 manual carries the `Maverick_Mach10` byline. **v1.1.1 is published on mod.io** with its version changelog under the file listing; v1.1.0 remains documented as [historical release notes](docs/mae_lax_4r_overpass_1/release-v1.1.0.md). The airport and optional adapter retain separate release versions.
+Earlier v1.1.0 release notes remain archived as [historical release notes](docs/mae_lax_4r_overpass_1/release-v1.1.0.md).
 
 ## Our mission
 
@@ -103,6 +106,7 @@ For current maintenance work and bug reports, use the [issue tracker](https://gi
 - [Operating manual — web edition](docs/mae_lax_4r_overpass_1/operating-manual.md)
 - [Operating manual — printable PDF](docs/mae_lax_4r_overpass_1/Maverick_LAX_4R_Operating_Manual.pdf)
 - [Operating manual — mod.io guide](https://mod.io/g/transportfever3/r/maverick-lax-4-runway-overpass-airport-official-operating-manual)
+- [Airport v1.1.2 changelog](docs/mae_lax_4r_overpass_1/CHANGELOG.md)
 - [Airport v1.1.0 release notes (historical)](docs/mae_lax_4r_overpass_1/release-v1.1.0.md)
 
 The web manual and PDF are two formats of the same manual. Ongoing source maintenance takes place in the private development repository; this public repository holds the approved release documentation.

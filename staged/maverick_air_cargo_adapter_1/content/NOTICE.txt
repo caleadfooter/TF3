@@ -1,0 +1,18 @@
+Maverick Air Cargo Adapter - RETIRED
+=====================================
+
+This mod is now a no-op legacy stub. It loads nothing, declares no dependencies and
+injects no construction hook, so it cannot conflict with anything and existing saves
+that already have it enabled keep loading without a "Missing mod" warning.
+
+Its whole function - the Air Cargo Specialization (mod.io 6526800) integration for
+Maverick LAX 4-Runway Overpass Airport - is merged into that airport mod itself,
+starting with version 1.1.2 (staging revision 10):
+
+  intro_screen / mod manager  ->  enable "Maverick LAX 4-Runway Overpass Airport"
+  optional specialized cargo  ->  also enable "Air Cargo Specialization" (6526800)
+  optional maintenance supply ->  also enable "Advanced Maintenance" (6468560)
+
+No separate adapter mod and no adapter load order are required any more.
+
+You can unsubscribe from this stub whenever convenient.

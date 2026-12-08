@@ -1,0 +1,9 @@
+{
+  "modId": "maverick_air_cargo_adapter_1",
+  "revision": 16,
+  "description": "Maverick Air Cargo Adapter - retired, no-op legacy stub\nVersion 1.1.0, revision 16.\n\nTHIS MOD NO LONGER DOES ANYTHING. Its whole function was merged into Maverick LAX 4-Runway Overpass Airport (mod.io 6571407) in version 1.1.2, which now ships the Air Cargo Specialization integration itself.\n\nNOTICE - what to do now\n1. Enable Maverick LAX 4-Runway Overpass Airport v1.1.2 or later.\n2. Opt into specialized air cargo by also enabling Air Cargo Specialization (mod.io 6526800) by NewBread_. No separate adapter mod is required, and no load order has to be maintained beyond keeping both mods active.\n3. Unsubscribe from this stub whenever convenient. Keeping it enabled is harmless: it loads empty, declares no dependencies and touches no construction, so existing saves that already have it enabled keep working without a \"Missing mod\" warning.\n\nAdvanced Maintenance (mod.io 6468560) stays optional and is still used by the airport's Helicopter Depot road station.\n\nFull instructions: docs/mae_lax_4r_overpass_1/operating-manual.md, Section 2 (Installation & Load Order).",
+  "severityAdd": "None",
+  "severityRemove": "None",
+  "visible": true,
+  "cosmetic": false
+}
