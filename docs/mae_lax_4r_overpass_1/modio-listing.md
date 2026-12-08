@@ -30,7 +30,7 @@ Inspired by Los Angeles International Airport (LAX), this single unified 1,000 m
 
 #### What's new in 1.1.2
 
-- **Maverick LAX Helicopter Depot:** a standalone construction under Air buildings, with an H pad for launching and recalling helicopters and an integrated Road Station for maintenance supply delivery. It fits inside the World Way horseshoe and snaps to a road. Advanced Maintenance (mod.io ID `6468560`) is recommended, not required: with it active, supply trucks deliver through the Road Station for live supply-stock maintenance bonuses.
+- **Maverick LAX Helicopter Depot:** a standalone construction under Air buildings, with an H pad for launching and recalling helicopters and an integrated Road Station for maintenance supply delivery. It fits inside the World Way horseshoe and snaps to a road. [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) (mod.io ID `6468560`) is recommended, not required: with it active, supply trucks deliver through the Road Station for live supply-stock maintenance bonuses.
 - **Air Cargo Specialization built in:** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by **NewBread_** (`6526800`) is integrated directly into this airport mod when that mod is enabled — no separate adapter mod is needed. Cargo utility modules appear in Configure and every active cargo class loads and unloads at 200%. With it disabled, the airport builds as shipped.
 - **Landing Direction (Left | Right)** is chosen when a new airport is placed. It is not in Configure, so an existing airport keeps the layout it was built with.
 - **One approach-light module in Configure:** the vanilla Era B module before 1980 and the vanilla Era C module from 1980.
@@ -75,7 +75,7 @@ Five shipped settings (World Way Infield is always open with no setting; the per
 
 - **Required:** this mod only. No dependencies, no separate adapter mod, no load order.
 - [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by **NewBread_** (`6526800`) — **optional**; integrated directly into this airport mod when enabled (200% loading/unloading, no separate adapter mod needed).
-- Advanced Maintenance (mod.io ID `6468560`) — **optional**; live supply-stock maintenance bonuses for the Helicopter Depot Road Station.
+- [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) (mod.io ID `6468560`) — **optional**; live supply-stock maintenance bonuses for the Helicopter Depot Road Station.
 - **Source & Issue Tracker:** [https://github.com/caleadfooter/TF3](https://github.com/caleadfooter/TF3)
 
 #### Credits & acknowledgements

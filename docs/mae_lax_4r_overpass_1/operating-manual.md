@@ -8,7 +8,7 @@
 
 * **One Mod, No Required Dependencies:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) - the airport, the Helicopter Depot and the Air Cargo Specialization integration all ship inside this single mod.
 
-* **Optional Add-Ons:** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by NewBread\_ (specialized air cargo, integrated directly into this airport mod when enabled) and **Advanced Maintenance** (mod.io ID `6468560`, supply-stock maintenance for the Helicopter Depot). Both are optional; no separate adapter mod is needed.
+* **Optional Add-Ons:** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by NewBread\_ (specialized air cargo, integrated directly into this airport mod when enabled) and [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) (mod.io ID `6468560`, supply-stock maintenance for the Helicopter Depot). Both are optional; no separate adapter mod is needed.
 
 ## Key Points (60-Second Quick Start)
 
@@ -40,7 +40,7 @@ Inspired by Los Angeles International Airport (LAX), **Maverick LAX 4-Runway Ove
 
 * **Airside Detail & Ground Support Equipment:** Built-in base-game props dress the airside with no external dependencies: windsocks on both campuses, dynamic taxiway signage (location boards at every runway turnoff, cross-field junction, and active terminal or hangar stand, added and removed automatically as you place or remove terminals), green centreline lights on the painted yellow taxiway line, yellow hold-short guard-light pairs before every runway entrance, PAPI and threshold lights at every runway end, apron lamps and floodlight masts, plus baggage tug-and-cart trains, passenger stairs and cargo dollies parked in the apron service strip behind the gate nose stops.
 
-* **Maverick LAX Helicopter Depot (Included, Standalone):** The same mod also ships a separate ploppable helicopter depot - TF3 allows one depot per construction and the airport already uses its own - with an H pad and an integrated Road Station for maintenance supply delivery. It sits under **Air buildings**, fits the World Way horseshoe, and can be placed inside the horseshoe or alongside the field at any time, because the infield is always open. It always builds in full. Advanced Maintenance (mod.io ID `6468560`) is recommended for live supply-stock bonuses but is not required. See Section 8.
+* **Maverick LAX Helicopter Depot (Included, Standalone):** The same mod also ships a separate ploppable helicopter depot - TF3 allows one depot per construction and the airport already uses its own - with an H pad and an integrated Road Station for maintenance supply delivery. It sits under **Air buildings**, fits the World Way horseshoe, and can be placed inside the horseshoe or alongside the field at any time, because the infield is always open. It always builds in full. [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) (mod.io ID `6468560`) is recommended for live supply-stock bonuses but is not required. See Section 8.
 
 * **Electrified LAX World Way Horseshoe (On/Off) & open World Way Infield:** A widened 145 m central transit loop with inward snap stubs. The infield inside the loop is always open, with no setting, so you can build modular Bus & Tram Stations, parking garages, the Helicopter Depot or standalone landmarks there. Trees already on the infield are not cleared automatically: use **Landscaping → Remove Vegetation**.
 
@@ -53,7 +53,7 @@ Inspired by Los Angeles International Airport (LAX), **Maverick LAX 4-Runway Ove
 | Optional add-on | mod.io ID | What it adds | Needed? |
 | ----- | ----- | ----- | ----- |
 | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) *(by NewBread\_)* | `6526800` | Specialized air cargo: cargo utility slots on the airport terminals and **200% (`2.0`) loading/unloading speed** on every active cargo class, with the cargo capacity bonus. | Optional - only specialized air cargo needs it. |
-| **Advanced Maintenance** | `6468560` | Live supply-stock maintenance bonuses for the **Helicopter Depot**, fed by trucks through its integrated Road Station. | Optional - the depot works standalone. |
+| [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) | `6468560` | Live supply-stock maintenance bonuses for the **Helicopter Depot**, fed by trucks through its integrated Road Station. | Optional - the depot works standalone. |
 
 > **Built-In Air Cargo Specialization Integration (v1.1.2):** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) *(by NewBread\_, mod.io ID `6526800`)* is integrated directly into this airport mod when that mod is enabled — no separate adapter mod is needed. It remains optional and supplies the specialization itself; without it, the airport builds as shipped with no cargo utility slots.
 
@@ -227,7 +227,7 @@ The **Maverick LAX Helicopter Depot** ships inside the same mod as a **separate 
 
 **Using it:** place the depot -> snap its road stub to a street -> buy helicopters in the depot window -> assign them to a line that serves the H pad, exactly like a vanilla heliport. The depot is a **separate construction**: it can be placed before or after the airport, and with no LAX airport in the game at all it builds in full. If you want it on the horseshoe, place it there directly; the infield is always open.
 
-> **Advanced Maintenance (recommended, not required):** with **Advanced Maintenance** (mod.io ID `6468560`) active, trucks can deliver supplies through the **Road Station** and the hangar gains live supply-stock maintenance bonuses. The depot itself works standalone without that mod; only the bonus supply stock depends on it.
+> **Advanced Maintenance (recommended, not required):** with [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) (mod.io ID `6468560`) active, trucks can deliver supplies through the **Road Station** and the hangar gains live supply-stock maintenance bonuses. The depot itself works standalone without that mod; only the bonus supply stock depends on it.
 
 **Known limits (v1):**
 
