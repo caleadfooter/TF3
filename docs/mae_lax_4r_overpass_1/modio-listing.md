@@ -31,7 +31,7 @@ Inspired by Los Angeles International Airport (LAX), this single unified 1,000 m
 #### What's new in 1.1.2
 
 - **Maverick LAX Helicopter Depot:** a standalone construction under Air buildings, with an H pad for launching and recalling helicopters and an integrated Road Station for maintenance supply delivery. It fits inside the World Way horseshoe and snaps to a road. Advanced Maintenance (mod.io ID `6468560`) is recommended, not required: with it active, supply trucks deliver through the Road Station for live supply-stock maintenance bonuses.
-- **Air Cargo Specialization is built in,** and the Maverick Air Cargo Adapter is retired. With [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (`6526800`) active, cargo utility modules appear in Configure and every active cargo class loads and unloads at 200%. With it disabled, the airport builds as shipped. The old adapter mod is now an empty legacy stub that can be unsubscribed.
+- **Air Cargo Specialization built in:** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by **NewBread_** (`6526800`) is integrated directly into `mae_lax_4r_overpass_1` when that mod is enabled — no separate adapter mod is needed. Cargo utility modules appear in Configure and every active cargo class loads and unloads at 200%. With it disabled, the airport builds as shipped.
 - **Landing Direction (Left | Right)** is chosen when a new airport is placed. It is not in Configure, so an existing airport keeps the layout it was built with.
 - **One approach-light module in Configure:** the vanilla Era B module before 1980 and the vanilla Era C module from 1980.
 - **World Way Infield is always open,** with no setting. The infield has no plaza collider, so the Helicopter Depot and infield buildings can be placed at any time. Trees already on the infield are not cleared automatically: use **Landscaping → Remove Vegetation**.
@@ -63,6 +63,8 @@ Inspired by Los Angeles International Airport (LAX), this single unified 1,000 m
 
 #### Settings (alphabetical)
 
+Five shipped settings (World Way Infield is always open with no setting; the perimeter fence is always on with no setting):
+
 - **Landing Direction** — `Left` | `Right`. Chosen when a new airport is placed; it is not changeable in Configure. `Left`, the default, is the 06/07 layout existing airports already have.
 - **LAX World Way** — `On` | `Off`. Enables the electrified central loop, transit snap stubs, and dual West cross-field taxiways. Locks on placement.
 - **Runway Ops** — `4 Runways` | `Single Hub`. Runs both airfields independently for four-runway throughput, or simplifies to one primary runway pair. Locks on placement.
@@ -71,10 +73,9 @@ Inspired by Los Angeles International Airport (LAX), this single unified 1,000 m
 
 #### Operating manual & optional add-ons
 
-- **Required:** this mod only. No dependencies, no load order.
-- [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by NewBread_ (`6526800`) — **optional**; specialized air cargo at 200% loading/unloading.
-- Advanced Maintenance (mod.io ID `6468560`) — **optional**; live supply-stock maintenance bonuses for the Helicopter Depot.
-- The former [Maverick Air Cargo Adapter](https://mod.io/g/transportfever3/m/maverick-air-cargo-adapter) is retired and merged into this mod. Its page is kept for existing saves.
+- **Required:** this mod only. No dependencies, no separate adapter mod, no load order.
+- [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by **NewBread_** (`6526800`) — **optional**; integrated directly into `mae_lax_4r_overpass_1` when enabled (200% loading/unloading, no separate adapter mod needed).
+- Advanced Maintenance (mod.io ID `6468560`) — **optional**; live supply-stock maintenance bonuses for the Helicopter Depot Road Station.
 - **Source & Issue Tracker:** [https://github.com/caleadfooter/TF3](https://github.com/caleadfooter/TF3)
 
 #### Credits & acknowledgements

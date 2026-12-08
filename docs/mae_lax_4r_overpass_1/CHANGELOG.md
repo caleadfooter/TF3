@@ -9,7 +9,7 @@ Replaces **1.1.1, revision 3**. The unpublished staging revisions 4–24 used du
 ### New
 
 - **Maverick LAX Helicopter Depot** — a standalone construction listed under Air buildings. It pairs the vanilla heliport hangar (capacity 5, 800 m catchment) with an H pad for launching and recalling helicopters and an integrated **Road Station** for maintenance supply delivery. It fits inside the World Way horseshoe, snaps to a road, and has no Configure settings. **Advanced Maintenance** (mod.io `6468560`) is recommended, not required: with it active, supply trucks deliver through the Road Station for live supply-stock maintenance bonuses; the depot works standalone without it.
-- **Air Cargo Specialization built in.** The Maverick Air Cargo Adapter is merged into this mod and retired (`maverick_air_cargo_adapter_1` is now an empty legacy stub). With [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (`6526800`) active, cargo utility modules appear in Configure and every active cargo class loads and unloads at 200%. With it disabled, renamed or broken, the airport builds as shipped; no adapter and no load order are needed.
+- **Air Cargo Specialization built in.** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by **NewBread_** (`6526800`) is integrated directly into `mae_lax_4r_overpass_1` when that mod is enabled — no separate adapter mod or load order is needed. Cargo utility modules appear in Configure and every active cargo class loads and unloads at 200%. With it disabled, renamed or broken, the airport builds as shipped.
 - **Custom 3D UI icon pack** — isometric `.tga` catalogue, `@2x` and preview thumbnails for the Helicopter Depot.
 
 ### Changed

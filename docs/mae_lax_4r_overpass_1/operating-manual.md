@@ -8,7 +8,7 @@
 
 * **One Mod, No Required Dependencies:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) - the airport, the Helicopter Depot and the Air Cargo Specialization integration all ship inside this single mod.
 
-* **Optional Add-Ons:** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by NewBread\_ (specialized air cargo) and **Advanced Maintenance** (mod.io ID `6468560`, supply-stock maintenance for the Helicopter Depot). Both are optional; neither needs a companion adapter mod.
+* **Optional Add-Ons:** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by NewBread\_ (specialized air cargo, integrated directly into `mae_lax_4r_overpass_1` when enabled) and **Advanced Maintenance** (mod.io ID `6468560`, supply-stock maintenance for the Helicopter Depot). Both are optional; no separate adapter mod is needed.
 
 ## Key Points (60-Second Quick Start)
 
@@ -48,14 +48,14 @@ Inspired by Los Angeles International Airport (LAX), **Maverick LAX 4-Runway Ove
 
 * **What to subscribe to:** exactly **one mod** - [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport). Activate it in the save and the airport, its **Helicopter Depot** (Section 8) and the air cargo integration are all available.
 
-* **No load order to maintain.** The airport declares no required dependencies. Enable the mod on its own and everything in Sections 1-8 works, including a save that never had any companion mod.
+* **No load order to maintain.** The airport declares no required dependencies. Enable the mod on its own and everything in Sections 1-8 works without any extra add-on.
 
 | Optional add-on | mod.io ID | What it adds | Needed? |
 | ----- | ----- | ----- | ----- |
 | [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) *(by NewBread\_)* | `6526800` | Specialized air cargo: cargo utility slots on the airport terminals and **200% (`2.0`) loading/unloading speed** on every active cargo class, with the cargo capacity bonus. | Optional - only specialized air cargo needs it. |
 | **Advanced Maintenance** | `6468560` | Live supply-stock maintenance bonuses for the **Helicopter Depot**, fed by trucks through its integrated Road Station. | Optional - the depot works standalone. |
 
-> **Upgrading from the Maverick Air Cargo Adapter (v1.1.2):** version 1.1.2 integrates the Maverick Air Cargo Adapter's functionality into the airport, so the separate adapter mod is no longer needed. Players on v1.1.2 can use cargo specialization with the separate Maverick adapter **disabled or unsubscribed**: the airport finds Air Cargo Specialization itself. [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) *(by NewBread\_)* remains optional and is still the mod that supplies the specialization. Without it the airport builds as shipped, with no cargo utility slots.
+> **Built-In Air Cargo Specialization Integration (v1.1.2):** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) *(by NewBread\_, mod.io ID `6526800`)* is integrated directly into `mae_lax_4r_overpass_1` when that mod is enabled — no separate adapter mod is needed. It remains optional and supplies the specialization itself; without it, the airport builds as shipped with no cargo utility slots.
 
 * **How the cargo integration stays optional:** the airport probes for Air Cargo Specialization when the constructions load and again when a terminal is updated. If the specialization is missing, renamed or broken, the probe fails quietly and the airport builds exactly as shipped - there is no crash, no missing script and no red error in the log. With the specialization active, cargo utility modules appear in **Configure** and every active cargo class runs at 200%.
 
@@ -247,7 +247,6 @@ The **Maverick LAX Helicopter Depot** ships inside the same mod as a **separate 
 | **Depot says `"Maximum Number Reached"`** | Intentional stability cap (1 depot per airport). Both North and South airfields share the single South depot via the West cross-field taxiways. | 
 | **No passenger buses/trams in Buy Vehicles** | Check the depot window title - make sure you opened a regular **Road / Tram Depot**, not a cargo-only warehouse depot. | 
 | **Air Cargo specialization icons look dimmed/faint in `Configure`** | A central Bus/Tram Station or roads already occupy the **World Way Infield**. Placement still worked in the reported layout. Try the slot normally, then verify capacity and actual cargo transfers. |
-| **Old `Maverick Air Cargo Adapter` still in the mod list** | v1.1.2 has the adapter's functionality built in. Disable or unsubscribe from the adapter, and enable **Air Cargo Specialization** (`6526800`) next to the airport for the 200% cargo speed. | 
 | **A terminal slot shows red (`Construction Not Possible`)** | v1.1.2 removed the midfield cross-taxiways, so no taxiway link crosses the former midfield junctions. If a slot is still refused, an occupied neighbour is in the way: free up space or use another slot on the same pier. | 
 | **Cargo warehouse / industry is too far from the catchment area** | Open **Configure** and increase the **Station & Depot Range** slider (`1x`-`4x`) to expand the catchment ring live - no demolish or rebuild needed. | 
 | **Can't change Landing Direction, LAX World Way, Runway Ops, or Underpass Depth after placement** | These four are pre-placement only. Set them before placing. **Station & Depot Range** remains changeable post-placement in Configure. |
