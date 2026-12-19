@@ -1,0 +1,30 @@
+function data()
+return {
+		boundingInfo = {
+			bbMax = { 25.4867, 25.4867, 53.8125, },
+			bbMin = { -25.4867, -25.4867, -0.598172, },
+		},
+
+		lods = {
+			{
+				node = {
+					children = {
+						{
+							materials = { "mat/lax_arch.mtl", "mat/lax_saucer.mtl", "mat/lax_core.mtl", },
+							mesh = "msh/Arch1_lod0.msh",
+							name = "lax_theme_building_lod0",
+							transf = { 1, 0, 0, 0, 0, 1, -1.62921e-07, 0, 0, 1.62921e-07, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 12671.6,
+			},
+		},
+
+		metadata = { },
+		version = 2,
+	}
+end

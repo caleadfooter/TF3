@@ -243,6 +243,19 @@ return {
             },
         }
 
+        -- Station & Depot Range: the depot and the truck station radii are the base values built above
+        -- times the 2x, 4x or 8x multiplier, recomputed from those fresh base values on every rebuild.
+        local rangeMultipliers = { 2.0, 4.0, 8.0 }
+        local rangeMult = rangeMultipliers[(params and params.mae_range) or 1] or rangeMultipliers[1]
+        for _, subcon in ipairs(result.subconstructions) do
+            if subcon.depot and subcon.depot.catchmentArea then
+                subcon.depot.catchmentArea.radius = subcon.depot.catchmentArea.radius * rangeMult
+            end
+            if subcon.station and subcon.station.catchmentAreas then
+                for _, ca in ipairs(subcon.station.catchmentAreas) do ca.radius = ca.radius * rangeMult end
+            end
+        end
+
         -- The snap point is the road stub's outer tip, with STREET as the only snap type and interior
         -- snapping (allowSnapToBaseEdgeEnds left unset), as the vanilla road depot does. The engine then
         -- splits the straight at the tip, which makes the junction. Rev 16 used a tip 3 m inside and ends.

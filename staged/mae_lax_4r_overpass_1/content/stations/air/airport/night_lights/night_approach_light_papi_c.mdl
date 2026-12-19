@@ -1,0 +1,169 @@
+function data()
+return {
+		boundingInfo = {
+			bbMax = { 1.6, 3.8, 1.52949, },
+			bbMin = { -1.6, -3.8, -0.421314, },
+		},
+		collider = {
+			params = {
+				halfExtents = { 1.6, 3.8, 0.9754, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{
+				node = {
+					children = {
+						{
+							children = {
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_white_light_lod0.msh",
+									name = "approach_light_papi_c_white_light",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -1, 0, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_white_light_lod0.msh",
+									name = "approach_light_papi_c_white_light_2",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -3, 0, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_red_light_lod0.msh",
+									name = "approach_light_papi_c_red_light",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 1, 0, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_red_light_lod0.msh",
+									name = "approach_light_papi_c_red_light_2",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 3, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_lod0.msh",
+									name = "apporach_light_papi_c",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -1, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_lod0.msh",
+									name = "apporach_light_papi_c_4",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -3, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_lod0.msh",
+									name = "apporach_light_papi_c_2",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 1, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_lod0.msh",
+									name = "apporach_light_papi_c_3",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 3, 0, 1, },
+								},
+							},
+							name = "approach_light_papi",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 50,
+			},
+			{
+				node = {
+					children = {
+						{
+							children = {
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_white_light_3_lod1.msh",
+									name = "approach_light_papi_c_white_light_3",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -1, 0, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_white_light_3_lod1.msh",
+									name = "approach_light_papi_c_white_light_4",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -3, 0, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_red_light_3_lod1.msh",
+									name = "approach_light_papi_c_red_light_3",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 1, 0, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_red_light_3_lod1.msh",
+									name = "approach_light_papi_c_red_light_4",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 3, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_5_lod1.msh",
+									name = "apporach_light_papi_c_5",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -1, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_5_lod1.msh",
+									name = "apporach_light_papi_c_6",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, -3, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_5_lod1.msh",
+									name = "apporach_light_papi_c_7",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 1, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/apporach_light_papi_c_5_lod1.msh",
+									name = "apporach_light_papi_c_8",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 3, 0, 1, },
+								},
+							},
+							name = "approach_light_papi_lod1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 50,
+				visibleTo = 300,
+			},
+			{
+				node = {
+					children = {
+						{
+							children = {
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_papi_c_lod2.msh",
+									name = "approach_light_papi_c",
+									transf = { 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 1, 0, 1, },
+								},
+							},
+							name = "approach_light_papi_lod2",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 300,
+				visibleTo = 900,
+			},
+		},
+		metadata = { },
+		version = 2,
+	}
+end

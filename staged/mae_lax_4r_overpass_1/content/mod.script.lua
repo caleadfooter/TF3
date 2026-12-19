@@ -14,6 +14,8 @@ local SPEC_API = AIR_CARGO_MOD .. "::/scripts/air_cargo_specialization.tl"
 local SPEC_PREPROCESS = AIR_CARGO_MOD .. "::/scripts/air_station_wrapper.script@preProcessFn"
 local CARGO_HOOK = "mae_lax_4r_overpass_1::/stations/air/lax_air_cargo.script@updateFn"
 
+print("[LAX-AIR-CARGO] mod.script.lua loaded")
+
 -- Engine global. The local alias is a no-op at run time and keeps
 -- tools/lint_lua_globals.py quiet, whose whitelist has no entry for ug_require.
 local ug_require = ug_require
@@ -36,8 +38,9 @@ end
 function data()
     return {
         runFn = function()
+            print("[LAX-AIR-CARGO] runFn registering loadConstruction modifier")
             addModifier("loadConstruction", function(name, d)
-                local key = (name or ""):gsub("%.lua$", "")
+                local key = (name or ""):gsub("%.lua$", ""):gsub("%.con$", "")
                 local kind = ADAPTED[key]
                 if not kind then
                     return d
@@ -57,7 +60,9 @@ function data()
                 -- airport keeps its own preProcessScript, so an inactive or renamed mod
                 -- can never leave a dangling fileName in the construction.
                 local pre = d.preProcessScript
-                if pre and pre.fileName and specializationPresent() then
+                local specPresent = specializationPresent()
+                local preWrapped = false
+                if pre and pre.fileName and specPresent then
                     d.preProcessScript = {
                         fileName = SPEC_PREPROCESS,
                         params = {
@@ -67,7 +72,9 @@ function data()
                             constrName = key,
                         },
                     }
+                    preWrapped = true
                 end
+                print("[LAX-AIR-CARGO] loadConstruction " .. key .. " specPresent=" .. tostring(specPresent) .. " preWrapped=" .. tostring(preWrapped))
 
                 return d
             end)

@@ -31,7 +31,10 @@ return {
             cargoClassesIncluded = { "PASSENGERS", "UNIVERSAL" },
         },
     },
-    params = {},
+    -- Mirrors the airport's Station & Depot Range (2x default, 8x max); changeable in Configure.
+    params = {
+        { key = "mae_range", name = _("Station & Depot Range"), group = "range", values = { "2x", "4x", "8x" }, defaultIndex = 1, displayMode = "Horizontal", postConstructionModifiable = true },
+    },
     availability = {
         yearFrom = 1950,
         yearTo = 0,

@@ -11,6 +11,11 @@ local transf = require "::/scripts/mat4.tl"
 local constructionutil = require "::/scripts/construction/constructionutil.lua"
 local collider_util_serialized = require "::/scripts/construction/collider_util_serialized.tl"
 local modulesutil = require "::/scripts/construction/modulesutil.lua"
+-- clamp() for the World Way tram level. Base-game scripts require the module as math_util
+-- (base/vehicle_metadata_util.lua, gui/main/builtin.lua); without this line `math_util` is a
+-- plain nil global and every tool upgrade of a placed airport throws
+-- "attempt to index global 'math_util' (a nil value)".
+local math_util = require "::/scripts/mathutil.lua"
 
 
 local RUNWAY_STREET    = "::/infrastructure/street/airport/airport_runway_medium.street_template"
@@ -23,6 +28,8 @@ local TAXI_STREET      = "::/infrastructure/street/airport/airport_taxiway_mediu
 local UNDERPASS_STREET = "::/infrastructure/street/town/town_new_large.street_template"
 local UNDERPASS_TUNNEL = "::/infrastructure/tunnel/tunnel_b_car.tunnel"
 local HORSESHOE_STREET = "::/infrastructure/street/town/town_new_medium_tram_electrified.street_template"
+-- Plain tram street, no catenary: the horseshoe when its Tram Track is set to "Yes" (overhead wire off).
+local HORSESHOE_STREET_PLAIN = "::/infrastructure/street/town/town_new_medium.street_template"
 
 function data()
 
@@ -37,8 +44,112 @@ local hangar2SlotId       = 2500
 local terminal2SlotId     = 70500
 
 local landingSlotId       = 9000
+-- switches the overhead wire. A fresh placement gets level 3 (electric).
+local function horseshoeTramLevel(params)
+    if type(params) == "table" and type(params.worldWayTram) == "number" then
+        return math_util.clamp(params.worldWayTram, 1, 3)
+    end
+    return 3
+end
+
+-- Street template and tramTrackType for a horseshoe level.
+local function horseshoeStreet(level)
+    if level >= 3 then
+        return HORSESHOE_STREET, "ELECTRIC"
+    end
+    if level == 2 then
+        return HORSESHOE_STREET_PLAIN, "YES"
+    end
+    return HORSESHOE_STREET_PLAIN
+end
+
+-- Reads the tram track level a tool asks for when it only reports the street template it drew.
+-- The template pairs are unambiguous: the electrified medium town street is level 3 (rails and
+-- overhead wire), the plain medium town street is its catenaryRemove twin and is level 2 (rails,
+-- no wire), and any other street or road carries no tram track at all and is level 1. A rail
+-- track template is not a street and leaves the horseshoe alone (nil).
+local function drawnHorseshoeTramLevel(streetTemplate)
+    local rep = api.res.streetTemplateRep
+    local entry = rep.get(rep.find(streetTemplate))
+    -- roadType is the RoadType record (STREET / TRACK), not a string, so it is compared the way
+    -- base/mod.script.tl and construction_react_util.tl compare it.
+    if entry == nil or entry.roadType ~= api.type["enum"].RoadType.STREET then
+        return nil
+    end
+    if streetTemplate == HORSESHOE_STREET or entry.catenaryRemove ~= nil then
+        return 3
+    end
+    if entry.catenaryAdd ~= nil then
+        return 2
+    end
+    return 1
+end
+
+-- The horseshoe level a tool leaves behind, or nil when the tool asks for a worldWayTram that already
+-- matches what the horseshoe shows. The value only reaches the no-op updateFn from a new airport or a
+-- save-load, where it does the same thing every time, so it cannot stop a tool from being applied.
+local function horseshoeTramTrack(params, requested)
+    local level = horseshoeTramLevel(params)
+    if requested == nil or requested == level then
+        return nil
+    end
+    return requested
+end
 
 return {
+    -- TF3 Tram Track / Catenary tools. The con.lua points isAffectedByToolScript at
+    -- "...@isAffectedByToolFn" and upgradeScript at "...@upgradeFn", and the engine resolves
+    -- that address against the table this module returns, so both hooks are plain fields here.
+    -- They test the tool through conConfigAdd and adopt its values in upgradeFn, so a tram tool
+    -- re-run rewrites the World Way horseshoe tram track in place.
+    isAffectedByToolScript = {
+        fileName = "mae_lax_4r_overpass_1::/stations/air/lax_4r_overpass.script@isAffectedByToolFn",
+        params = {}
+    },
+    upgradeScript = {
+        fileName = "mae_lax_4r_overpass_1::/stations/air/lax_4r_overpass.script@upgradeFn",
+        params = {}
+    },
+
+    isAffectedByToolFn = function(captureParams, params, conConfigAdd, conConfigRemove)
+        conConfigAdd = conConfigAdd or {}
+        if conConfigAdd.tramTrack or conConfigAdd.tramCatenary then
+            return true
+        end
+        if conConfigAdd.streetTemplate then
+            local rep = api.res.streetTemplateRep
+            local st = rep.get(rep.find(conConfigAdd.streetTemplate))
+            return st ~= nil and st.roadType == api.type["enum"].RoadType.STREET
+        end
+        return false
+    end,
+
+    -- The tram track the tool leaves behind goes into the explicit `worldWayTram` param, and updateFn
+    -- maps it onto the World Way horseshoe edge list, so a tool re-run rebuilds the horseshoe with the
+    -- tram track the tool asked for. `tramTrack` (No / Yes / Electric, param_util) is read as the level
+    -- itself, as modular_terminal does. When the tool only reports the street template it chose, the
+    -- level comes from the tram track updateFn draws for that template: overhead wire -> 3, rails
+    -- without wire -> 2, no track -> 1. Anything else leaves the horseshoe alone, which keeps the
+    -- airport's own Rails that change the power layout off the tram track (they only move the runways).
+    upgradeFn = function(captureParams, params, slotId, constructionConfig)
+        -- A save-load or a tool that reports nothing still calls in here, so both tables are
+        -- treated as optional: the horseshoe simply keeps the level it already has.
+        params = params or {}
+        constructionConfig = constructionConfig or {}
+        local requested
+        local tramTrack = constructionConfig.tramTrack
+        if type(tramTrack) == "number" then
+            requested = math_util.clamp(tramTrack, 1, 3)
+        elseif constructionConfig.streetTemplate then
+            requested = drawnHorseshoeTramLevel(constructionConfig.streetTemplate)
+        end
+        local level = horseshoeTramTrack(params, requested)
+        if level ~= nil then
+            params.worldWayTram = level
+        end
+        return params
+    end,
+
     preProcessFn = function(captureParams, params, change)
         if change.added then
             params.modules[change.slotId] = change.module
@@ -49,6 +160,7 @@ return {
     end,
 
     createTemplateFn = function(captureParams, params)
+        -- The fixed four-runway template accepts legacy params without reading the removed toggles.
         -- Starter modules cleanly outside the central X[-65,+65] Large Street corridor:
         -- X = -500 + 20*k  ->  k=2 (-460), k=7 (-360), k=31 (+120), k=34 (+180)
         local m = {}
@@ -84,14 +196,15 @@ return {
         }
         if not params.modules then params.modules = {} end
 
-        local dualAirfield = (params.atcMode or 1) == 1
-        local hasWorldWay  = (params.worldWay or 1) == 1
-        -- Landing Direction (rev 20, vanilla-style Left / Right). Left (index 1, the default) is the 06/07
-        -- layout the airport has always had: aircraft land eastbound and touch down at the west threshold.
-        -- Right (index 2) is the mirror image, 24/25: they land westbound and touch down at the east
-        -- threshold. Every X below is written in the 06/07 frame and mirrored by MX for Right. Terminals,
-        -- the horseshoe, the World Way cross-field links and the signage are not mirrored.
-        local westbound = (params.mae_dir or 1) == 2
+        -- Ignore saved atcMode and worldWay values. Rebuilds use four runways and World Way.
+        local dualAirfield = true
+        local hasWorldWay = true
+        -- Preserve the saved layout indices, including saves predating Runway Direction.
+        -- Index 1 approaches opposite World Way (Oceanic). Index 2 approaches from World Way (Standard).
+        local flowIndex = params.mae_dir or 1
+        if params.runwayOps == 2 then flowIndex = 2 end
+        local westbound = flowIndex == 2
+        -- MX mirrors the directed runway roll once for index 2.
         local function MX(x) return westbound and -x or x end
         local function MYaw(yaw) return westbound and ((yaw + 180) % 360) or yaw end
         local depths = { -12.0, -14.0, -16.0 }
@@ -101,24 +214,20 @@ return {
         local taxiwayEndX   =  500
         local slotDistance  = 20
         local numSlots      = 50
-        local slotHeight    = 110
-        local slotYDistance = 40
 
         -- Symmetrical LAX Y coordinates (widened by +40 m per side)
-        local runway25L_Y = -389 -- South Outer (TAKEOFF)
-        local runway25R_Y = -330 -- South Inner (LANDING)
+        local runway25L_Y = -389 -- South Outer (LANDING)
+        local runway25R_Y = -330 -- South Inner (TAKEOFF)
         local taxiSouth_Y = -270 -- South Taxiway
         local modSouthY   = -175 -- South module centers (occupy Y[-230, -120], facing -1)
 
         local modNorthY   =  175 -- North module centers (occupy Y[+120, +230], facing +1)
         local taxiNorth_Y =  270 -- North Taxiway
-        local runway24L_Y =  330 -- North Inner (LANDING)
-        local runway24R_Y =  389 -- North Outer (TAKEOFF)
+        local runway24L_Y =  330 -- North Inner (TAKEOFF)
+        local runway24R_Y =  389 -- North Outer (LANDING)
 
-        -- Rev 15: no midfield cross-taxiways. The links that used to sit at X = -260 and +240
-        -- (slots 12 and 37) sent departures onto 06R to backtrack and let arrivals leave the runway
-        -- early. Landings now roll the full runway to the east exit at X = +460, and the take-off
-        -- runway is reached only at its threshold. Module slot numbers are unchanged.
+        -- There is no mid-runway crossing taxiway: a landed aircraft used it to leave the outer runway
+        -- early and backtracked along the runway to reach it. Arrivals roll on to the exit at X = +500.
 
         local airportLimitStart = taxiwayStartX - (hasWorldWay and 60 or 40)
         local airportLimitEnd   = taxiwayEndX + 40
@@ -138,6 +247,28 @@ return {
         )
         result.colliders = { southBox, northBox }
 
+        -- Tree clearing outside the World Way infield.
+        -- Evidence: areas inside a result.colliders box came out tree-free (commit 5c5e8e7), the band
+        -- between the two airfield boxes kept its trees although the flat EQUAL alignment and the paving
+        -- already covered it, and a build with 84 invisible.mdl bounding-box models over the band
+        -- (mae_lax_4r_trees_1) still left the trees. The vanilla airfield/airport scripts clear their
+        -- land with a BOX collider as well. So a collider is the working mechanism, but a collider also
+        -- blocks buildings and streets, and the infield must stay open. These boxes therefore cover only
+        -- the parts of the band that are not the infield: the west cap beyond the horseshoe arc (arc
+        -- centreline X -445, 16 m street half width, 3 m margin) and one strip along each outer edge of
+        -- the horseshoe streets (centreline Y +/-85, outer edge +/-101, 3 m margin). Same Z range as the
+        -- airfield boxes (-2..38). The infield interior X > -445, |Y| < 104 has no collider.
+        local function clearBox(minX, maxX, minY, maxY)
+            return collider_util_serialized.createBox(
+                vec3.new((minX + maxX) / 2, (minY + maxY) / 2, 18),
+                vec3.new((maxX - minX) / 2, (maxY - minY) / 2, 20))
+        end
+        local capEndX = -445 - 16 - 3
+        result.colliders[#result.colliders + 1] = clearBox(airportLimitStart, capEndX, -120, 120)
+        result.colliders[#result.colliders + 1] = clearBox(capEndX, airportLimitEnd, 104, 120)
+        result.colliders[#result.colliders + 1] = clearBox(capEndX, airportLimitEnd, -120, -104)
+
+        print("[LAX-COMBINED-1] mae_lax_4r_overpass_1: script colliders " .. #result.colliders .. " (2 airfield + 3 clearing); inner X=-500 cross-field link removed; outer X=-530 retained")
         local function footprintPolygon()
             return {
                 { airportLimitStart, bottomY, 0 },
@@ -155,15 +286,8 @@ return {
             { face = footprintPolygon(), modes = { { type = "FILL", key = "::/industries/shared/gtex/cut_grass_mix.gtex" } } },
         }
 
-        -- Permanent light terminal-apron paving over the terminal rows, apron strips and
-        -- the central LAX World Way horseshoe interior. The paving uses this mod's own
-        -- all-climate lax_concrete.tmat (sand-beige concrete sampled from the vanilla
-        -- airport terminal concrete), so it never falls back to climate terrain such as
-        -- snow_01.tmat, which is climate-locked to subarctic/temperate and turns to grass
-        -- on a Tropical map. A one-pixel priority-10 gtex keeps the whole airport paving
-        -- on that single material and cleanly covers the approach-pad none.gtex faces.
-        -- The runway infield (including the narrow medians between 24L/24R and
-        -- 25L/25R) stays grass.
+        -- Gray concrete covers the terminal aprons and World Way plaza.
+        -- Runway medians and approach-light corridors retain their terrain.
         local PAVING_GTEX = "mae_lax_4r_overpass_1::/ground_texture/lax_apron_concrete.gtex"
         local pavingMinX  = -530                 -- west edge of the terminal module footprint
         local pavingMaxX  = airportLimitEnd      -- +540 m east entry edge
@@ -181,20 +305,15 @@ return {
                 loop = true,
             }
         end
-        -- Approach-pad faces written in the 06/07 frame (x0..x1); mirrored for the Right setting.
-        local function addApproachPaving(x0, x1, minY, maxY)
-            local a, b = MX(x0), MX(x1)
-            addPavingFace(math.min(a, b), minY, math.max(a, b), maxY)
-        end
         addPavingFace(pavingMinX,  taxiSouth_Y,  pavingMaxX,  -pavingHalfY) -- south terminals + apron to inner taxiway
         addPavingFace(centralMinX, -pavingHalfY, pavingMaxX,   pavingHalfY) -- World Way horseshoe interior / plaza
         addPavingFace(pavingMinX,  pavingHalfY,  pavingMaxX,   taxiNorth_Y) -- north terminals + apron to inner taxiway
 
         -- World Way Infield is always open (rev 16: the Clear Trees / Buildable setting was removed).
         -- There is no plaza collider, so nothing blocks buildings or the Helicopter Depot inside the
-        -- horseshoe, and the Helicopter Depot builds there whenever it is placed. TF3 clears trees only
-        -- where a collider covers the ground, so trees already on the infield stay: remove them with
-        -- Landscaping -> Remove Vegetation. The infield paving above keeps the concrete clean.
+        -- horseshoe, and the Helicopter Depot builds there whenever it is placed. A collider clears
+        -- trees (observed in game, commit 5c5e8e7), so the collider-free band |Y| < 120 kept its trees.
+        -- Rev 27 (hypothesis, NOT tested): boxes along the band's outer parts clear trees; see clearBox.
 
         -- Strict 1-depot cap across both airfields
         local hasHangar = false
@@ -213,13 +332,15 @@ return {
         -- only disables that UI painting (see construction_util_serialized.d.tl, record
         -- SlotConfig); the real collider check of the module model still applies when a module
         -- is placed or grown.
+        local landingRunwayYs = { runway25R_Y, runway25L_Y, runway24L_Y, runway24R_Y }
         result.slotConfig = {
-            landing_a            = { maxModules = -1, message = "" },
+            -- The tray compares occupied slots against this cap. A rebuild must still
+            -- permit all four existing modules, including when the tray is full.
+            landing_a            = { maxModules = #landingRunwayYs, message = "" },
             modern_hangar        = { maxModules = 1,  message = hasHangar and _("Maximum 1 Depot per Airport") or "", skipCollisionCheck = true },
             modern_main_building = { maxModules = -1, message = "", skipCollisionCheck = true },
             modern_terminal      = { maxModules = -1, message = "", skipCollisionCheck = true },
         }
-        local landingRunwayYs = { runway25R_Y, runway25L_Y, runway24L_Y, runway24R_Y }
         for i, ry in ipairs(landingRunwayYs) do
             result.slots[#result.slots + 1] = {
                 id = landingSlotId + i,
@@ -227,25 +348,6 @@ return {
                 type = "landing_a",
                 spacing = { 10, 40, 15, 15 },
             }
-        end
-
-        -- The vanilla landing-direction modules clear their approach-light pad
-        -- rectangles with none.gtex (priority 8). Cover those exact rectangles with
-        -- the same airport concrete so the pads read as one clean paved surface at
-        -- every zoom level. Era B has a single 40 x 24 m pad; Era C has a 60 x 30 m
-        -- head pad plus a 60 x 6 m lead-in strip.
-        local approachLightX = airportLimitStart + 5
-        for i, ry in ipairs(landingRunwayYs) do
-            local landingModule = params.modules[landingSlotId + i]
-            if landingModule ~= nil then
-                if type(landingModule) == "string"
-                    and landingModule:find("airport_era_b_landing_direction", 1, true) then
-                    addApproachPaving(approachLightX - 40, approachLightX, ry - 12, ry + 12)
-                else
-                    addApproachPaving(approachLightX - 60, approachLightX, ry - 15, ry + 15)
-                    addApproachPaving(approachLightX - 120, approachLightX - 60, ry - 3, ry + 3)
-                end
-            end
         end
 
         -- Native occupied1 (North, facing +1) and occupied2 (South, facing -1)
@@ -269,12 +371,12 @@ return {
         scanSide(mainBuilding2SlotId, hangar2SlotId, terminal2SlotId, occupied2, needsNode2)
 
         -- Give the parallel taxiways a junction node wherever a connector joins them: the West
-        -- cross-field taxiway (slot 0 = X -500) and both threshold connectors (slot 2 = X -460,
-        -- slot 48 = X +460). A connector that lands on a taxiway with no node dangles, and the street
-        -- proposal refuses dangling connectors. These nodes are forced, so the graph no longer depends
-        -- on which module slots are occupied: a save without the south hangar gets the same graph as a
-        -- fresh plop.
-        local junctionSlots = { 0, 2, 48 }
+        -- cross-field taxiway and the take-off entrance (slot 0 = X -500) and the overrun
+        -- exit (slot 50 = X +500). A connector that lands on a taxiway with no node dangles, and
+        -- the street proposal refuses dangling connectors. These nodes are forced, so the graph no
+        -- longer depends on which module slots are occupied: a save without the south hangar gets
+        -- the same graph as a fresh plop.
+        local junctionSlots = { 0, numSlots }
         local function addJunctionNodes(nodes)
             for _, slot in ipairs(junctionSlots) do
                 local duplicate = false
@@ -318,13 +420,28 @@ return {
         --
         -- Each runway is one roll lane, listed edge by edge so no edge index can point at half a
         -- runway after the engine splits a street edge at a junction. No runway has a junction
-        -- between its two ends (rev 15 removed the midfield cross-taxiways), so a take-off cannot
-        -- join the runway part-way and drive along it.
+        -- between its two ends (the mid-runway crossing is removed), so a take-off cannot join
+        -- the runway part-way and drive along it. A landing roll runs on to the overrun exit at
+        -- X +500 (taxiwayEndX), where the aircraft leaves the runway; it never backtracks.
 
         local runwayWestX     = taxiwayStartX - 30   -- west end of the runway pavement
         local runwayEastX     = taxiwayEndX + 30     -- east end of the runway pavement
-        local runwayThresholdX      = taxiwayStartX + 40   -- X = -460, 06/07 line-up pad
+        local exitX                 = taxiwayEndX          -- X = +500, existing runway vertex where the arrival exit meets the inner runway
         local runwayEastThresholdX  = taxiwayEndX - 40     -- X = +460, 24/25 line-up pad
+        -- OCEANCUT-BUILD: 2. Oceanic only (westbound false); Standard keeps the layout of baseline 8983995.
+        -- The inner take-off runway stops at its roll end (X +460) instead of the runway-end vertex (X +500), so it touches
+        -- the taxiway network ONLY at its take-off entrance (X -500). An arrival on the outer runway then has exactly one way
+        -- off: forward, through ONE straight axis-aligned connector at X +500 from the parallel taxiway (Y +/-270) to the
+        -- outer runway (Y +/-389). The connector does not land on, or cross, the inner runway.
+        local oceanicCutback = not westbound
+        local takeoffEndX    = runwayEastThresholdX    -- X = +460, where a cut-back take-off runway ends
+        local redLightEndX   = takeoffEndX + 10        -- X = +470, end light of a cut-back take-off runway
+        -- The Oceanic LANDING node sits at X +460, 40 m BEFORE the exit connector at X +500 (vanilla MakeRunway puts its
+        -- taxiway link 40 m past the landing node), so a 747 stops clear of the junction facing along the exit instead of
+        -- stopping on it and turning round. The roll edges end at X +460; the 460->500 edge and the 30 m end stub stay as
+        -- plain runway behind the node. Standard keeps its node on the X -500 vertex.
+        local oceanicLateExit = oceanicCutback
+        local landingNodeXs = {}   -- X of each LANDING node as built (filled by makeRunway), printed as proof below
 
         local function makeRunway(targetRunways, y, landing, takeoff)
             -- Vanilla MakeRunway point order (airport.script.lua:362): end-light stub, west
@@ -335,54 +452,66 @@ return {
             local pts = { MX(taxiwayStartX - 30), MX(taxiwayStartX), MX(taxiwayStartX + 40), MX(taxiwayEndX - 40), MX(taxiwayEndX), MX(taxiwayEndX + 30) }
             addEdge(runway_large, pts[1], y, pts[2], y)
             addEdge(runway_large, pts[2], y, pts[3], y)
-            -- The take-off node is the start of the roll (X -460): TF3 starts the speed-up there.
+            -- The take-off node is the start of the roll (X -460, pts[3]) and the taxiway entrance joins
+            -- the runway 40 m BEHIND it at the pavement start (X -500, pts[2]), exactly as in vanilla
+            -- airport.script.lua MakeRunway: the taxiway link is at taxiwayStartX and the TAKEOFF node is
+            -- at taxiwayStartX + waitSize (40 m), so an aircraft joins the runway, drives forward onto the
+            -- 40 m pad and reaches the node already facing down the roll. With the node ON the junction
+            -- (db109c0, and the original X -460 layout) the 747 stopped at the junction pointing back out
+            -- of the pavement and had to turn round (3N-T6). TF3 starts the speed-up at this node.
             local thresholdNode = #runway_large
             local firstRollEdge = #runway_large / 2
-            -- One continuous roll edge from the threshold (X -460) to the east line-up pad (X +460), so the
-            -- runway pavement has no gap. The landing node is the END of this roll (X +460, below).
+            -- One continuous roll from the line-up node (X -460) to the east line-up pad (X +460).
             addEdge(runway_large, pts[3], y, pts[4], y)
+            -- A landing roll continues to the overrun exit vertex (X +500): the landing node is
+            -- there, so the aircraft rolls out and turns off at the exit instead of stopping at
+            -- X +460 and backtracking. A take-off roll stays bounded at X +460 (920 m from the node at X -460).
+            if landing and not oceanicLateExit then
+                addEdge(runway_large, pts[4], y, pts[5], y)
+            end
+            -- Indexed like thresholdNode (0-based node index): the end of the roll.
+            local eastNode = #runway_large
             local lastRollEdge = #runway_large / 2 - 1
-            local function laneRangeEast(fromEdge, toEdge)
-                local list = {}
-                for e = fromEdge, toEdge do list[#list + 1] = { -1, e } end
-                return list
+            local rollEdges = {}
+            for e = firstRollEdge, lastRollEdge do
+                rollEdges[#rollEdges + 1] = { -1, e }
             end
             if takeoff then
-                -- Full-length take-off: the node is the threshold itself (X = -460) and the roll lane
-                -- up to X = +460 belongs to the run, so the engine gives the aircraft the whole 920 m
-                -- west to east. No junction joins this runway between its two ends.
                 targetRunways[#targetRunways + 1] = {
                     type = "TAKEOFF",
                     node = { -1, thresholdNode },
-                    edges = laneRangeEast(firstRollEdge, lastRollEdge),
+                    edges = rollEdges,
                 }
             end
             if landing then
-                -- Landing keeps the 06/07 direction the approach lights imply: the aircraft comes in over
-                -- the west threshold (the era_c landing-direction module stands at X = -555 there) and
-                -- rolls east along the whole roll (X -460 .. +460). It slows at the node, which is the east
-                -- end, and leaves by the east connector onto the parallel taxiway on its own side.
+                landingNodeXs[#landingNodeXs + 1] = runway_large[eastNode][1][1]
                 targetRunways[#targetRunways + 1] = {
                     type = "LANDING",
-                    node = { -1, thresholdNode },
-                    edges = laneRangeEast(firstRollEdge, lastRollEdge),
+                    node = { -1, eastNode },
+                    edges = rollEdges,
                 }
             end
-            addEdge(runway_large, pts[4], y, pts[5], y)
+            -- Rest of the pavement: the 40 m stretch to the exit vertex (take-off runways only,
+            -- landing runways already carry it) and the end-light stub. An Oceanic take-off runway
+            -- ends at its roll end (X +460): no 460->500 piece and no 500->530 stub, so the runway
+            -- has no vertex at the exit column and touches the taxiway network only at X -500.
+            if oceanicCutback and not landing then return end
+            if not landing or oceanicLateExit then
+                addEdge(runway_large, pts[4], y, pts[5], y)
+            end
             addEdge(runway_large, pts[5], y, pts[6], y)
         end
 
-        -- Build all 4 runways, north band first so the roll edges of both bands are listed the
-        -- same way. Runway identifiers are the real-world ones for a westbound departure
-        -- (landing-direction modules at the west end): 06R is the south inner runway, 06L the
-        -- south outer, 07L the north inner and 07R the north outer.
-        --   06R (y = -330) LANDING   06L (y = -389) TAKEOFF
-        --   07L (y = +330) LANDING   07R (y = +389) TAKEOFF
+        -- Outer runways receive arrivals, inner runways handle departures in both directions.
         local northTarget = dualAirfield and northRunways or southRunways
-        makeRunway(northTarget,  runway24L_Y, true,  false)   -- 07L
-        makeRunway(northTarget,  runway24R_Y, false, true)    -- 07R
-        makeRunway(southRunways, runway25R_Y, true,  false)   -- 06R
-        makeRunway(southRunways, runway25L_Y, false, true)    -- 06L
+        makeRunway(northTarget,  runway24L_Y, false, true)
+        makeRunway(northTarget,  runway24R_Y, true,  false)
+        makeRunway(southRunways, runway25R_Y, false, true)
+        makeRunway(southRunways, runway25L_Y, true,  false)
+        if oceanicCutback then
+            -- Proof line reports the node X actually built (read back from the edge list), not a literal.
+            print("[LAX-OCEANCUT-2] build 3C (oceancut_2 geometry restored): Oceanic inner runways end at X +460, single X +500 exit connector per band, LANDING node X = " .. table.concat(landingNodeXs, ", ") .. " (40 m before the exit)")
+        end
 
         -- Segmented parallel taxiway along a given Y, from the west runway end (X = -530) to the
         -- east runway end (X = +530). Module slots only add junction nodes; they no longer decide
@@ -413,39 +542,51 @@ return {
 
         -- Parallel taxiways run the whole field, from the west end of the runway roll to its east
         -- end, so no connector has to be invented anywhere else.
-        -- Threshold links (rev 24, the rev 18 layout): each parallel taxiway meets the landing runway and
-        -- the take-off runway at the west threshold (X -460; X +460 for Right), so the take-off node is
-        -- reached straight from the taxiway. There is no outer take-off loop: the rev 21 loop was rejected by
-        -- Configure ("ProposalData error: Construction Not Possible", rev 23 stdout). The landing node sits
-        -- on this threshold, so an arrival at this end meets the junction there.
+        -- Take-off entrance (3N): ONE connector per runway end, at the pavement start (X -500; X +500
+        -- for Standard), from the parallel taxiway straight onto the inner take-off runway where the
+        -- take-off node is. In game the old entrance at X -460 joined 40 m inside the pavement and a 747
+        -- waited with the pavement and threshold stripes behind it, next to the cross-field taxiway:
+        -- two taxiways side by side. The old X -460 and X +460 connectors are removed, so each end has
+        -- one junction. There is no outer take-off loop (the rev 21 loop was refused by Configure with
+        -- "ProposalData error: Construction Not Possible").
         buildParallelTaxiway(taxiSouth_Y, needsNode2)
-        addEdge(taxiway, MX(runwayThresholdX), taxiSouth_Y, MX(runwayThresholdX), runway25R_Y)
-        addEdge(taxiway, MX(runwayThresholdX), runway25R_Y, MX(runwayThresholdX), runway25L_Y)
+        addEdge(taxiway, MX(taxiwayStartX), taxiSouth_Y, MX(taxiwayStartX), runway25R_Y)
 
         buildParallelTaxiway(taxiNorth_Y, needsNode1)
-        addEdge(taxiway, MX(runwayThresholdX), taxiNorth_Y, MX(runwayThresholdX), runway24L_Y)
-        addEdge(taxiway, MX(runwayThresholdX), runway24L_Y, MX(runwayThresholdX), runway24R_Y)
+        addEdge(taxiway, MX(taxiwayStartX), taxiNorth_Y, MX(taxiwayStartX), runway24L_Y)
 
-        -- East connectors: on the east threshold line (X = +460), from the taxiway to each
-        -- landing runway, so a landing that rolls out to the east end leaves the runway there.
-        addEdge(taxiway, MX(runwayEastThresholdX), taxiSouth_Y, MX(runwayEastThresholdX), runway25R_Y)
-        addEdge(taxiway, MX(runwayEastThresholdX), taxiNorth_Y, MX(runwayEastThresholdX), runway24L_Y)
-
-        -- No midfield cross-taxiways (rev 15). The links that stood at X = -260 and +240 are gone:
-        -- departures no longer turn onto 06R to backtrack, and arrivals no longer leave early.
-        -- Each landing runway meets the parallel taxiways only at its threshold (X = -460) and at
-        -- its east connector (X = +460), so the take-off runway stays reachable at X = -460 alone.
+        -- Overrun exit (3N, verified in game as variant G). A 747-400F landing on 24R / 25L ran to the end
+        -- of the runway and backtracked along it. Every way off the outer landing runway used to be the
+        -- straight connector at the landing node (X = +/-460) or the overrun chain at the runway-end
+        -- vertex (X = +/-500); an aircraft still rolling at the node turned round at the end. The outer
+        -- link at X = +/-460 is gone: the outer landing runway is joined only at X = +/-500, by the same
+        -- axis-aligned (90 degree) taxiway -> inner runway -> outer runway chain as the published 1.1.1 and
+        -- the vanilla airport, so a landing rolls on past the node and turns off onto the parallel
+        -- taxiway at the runway end without reversing. The taxiway -> inner runway connector at X = +/-460
+        -- stays (take-off line-up pad link). Duplicate-save bisect on abd5d1c: the 3dc01a0 layout (A), a
+        -- dangling stub (B) and this chain without the X = +/-460 outer link (G) place in both Runway
+        -- Directions; every oblique edge joined to the network (C-F), and the 3dc01a0 layout plus a stub
+        -- (H), were refused with "Construction Not Possible", so the airfield network stays axis-aligned.
+        -- Mirrored with Runway Direction. Slot 50 (X = +500; X -500 is slot 0) is a forced junction node.
+        if oceanicCutback then
+            -- Oceanic: one straight 90 degree connector per band, parallel taxiway (X +500, Y +/-270) straight to the
+            -- outer landing runway vertex (X +500, Y +/-389). The inner runway has been cut back to X +460, so nothing
+            -- is crossed and the node at (500, +/-270) is still the forced slot-50 taxiway node.
+            addEdge(taxiway, exitX, taxiSouth_Y, exitX, runway25L_Y)
+            addEdge(taxiway, exitX, taxiNorth_Y, exitX, runway24R_Y)
+        else
+            addEdge(taxiway, MX(exitX), taxiSouth_Y, MX(exitX), runway25R_Y)
+            addEdge(taxiway, MX(exitX), runway25R_Y, MX(exitX), runway25L_Y)
+            addEdge(taxiway, MX(exitX), taxiNorth_Y, MX(exitX), runway24L_Y)
+            addEdge(taxiway, MX(exitX), runway24L_Y, MX(exitX), runway24R_Y)
+        end
 
         -- Cross-field taxiways linking South <-> North airfields (shared 1-depot access!)
         if hasWorldWay then
             -- World Way = On: East cross-field taxiway at X = +500 removed to clear World Way East entrance (X = +540).
-            -- Traffic routed via West dual cross-field taxiways (real-world LAX Taxiways AA & B). Their two
-            -- horizontal sides (X -530 to -500 on Y +/-270) are the parallel taxiways' own west ends, which
-            -- run from X -530, so they are not drawn again here: a second copy would overlap the parallel
-            -- taxiway edge and the street proposal refuses overlapping edges.
-            -- Northbound (AA):
-            addEdge(taxiway, taxiwayStartX, taxiSouth_Y, taxiwayStartX, taxiNorth_Y)
-            -- Southbound bypass (B):
+            -- Keep the outer West cross-field link at X -530 for shared depot access.
+            -- The inner X -500 link overlapped the western hangar apron; omit it.
+            -- The parallel taxiways retain their full runway-end spans.
             addEdge(taxiway, taxiwayStartX - 30, taxiNorth_Y, taxiwayStartX - 30, taxiSouth_Y)
         else
             -- World Way = Off: standard symmetrical East & West cross-field taxiways
@@ -570,11 +711,35 @@ return {
                 { {  180, -85, 0 }, { 0,  15, 0 } },
                 { {  180, -70, 0 }, { 0,  15, 0 } },
             }
+            -- Tram track level (see horseshoeStreet above): 3 is the electric tram street with an
+            -- explicit tramTrackType = "ELECTRIC", 2 is the plain tram street tagged "YES" (rails, no
+            -- overhead wire), 1 is the plain tram street with no tramTrackType at all so it renders
+            -- without tram rails - the same template/catenary pairing TF3's own streets ship.
+            local tramLevel = horseshoeTramLevel(params)
+            local tramStreet, tramTrackType = horseshoeStreet(tramLevel)
+            -- tramTrackType belongs inside params (tf3-docs constructions guide, and TF3's own
+            -- constructions): on the edge list itself it is ignored and the street keeps whatever
+            -- the template carries. Levels 2 and 3 name it; level 1 leaves it to the template.
+            local horseshoeParams = { type = tramStreet }
+            if tramTrackType ~= nil then
+                horseshoeParams.tramTrackType = tramTrackType
+            end
+            -- freeNodes marks nodes that do NOT belong to the construction. Freeing every horseshoe node
+            -- (staging builds after 1.1.1, for the Tram Track tool) makes a Configure rebuild treat the
+            -- whole World Way as world streets: the engine then rejects the rebuild with
+            -- "ProposalData error: Construction Not Possible" (stdout.txt 2026-12-10, fresh airport, every
+            -- Configure change, Station & Depot Range included). The published 1.1.1 sets no freeNodes and
+            -- its range change works. Only the snap nodes are free now, as the vanilla depots do; the Tram
+            -- Track tool therefore stops at the snap nodes until a rebuild-safe way is found.
+            local horseshoeSnapNodes = { 0, 19, 21, 23, 25, 27 }
+            local horseshoeFreeNodes = {}
+            for _, node in ipairs(horseshoeSnapNodes) do horseshoeFreeNodes[#horseshoeFreeNodes + 1] = node end
             result.edgeLists[#result.edgeLists + 1] = {
                 type = "STREET",
-                params = { type = HORSESHOE_STREET },
+                params = horseshoeParams,
                 edges = road_horseshoe,
-                snapNodes = { 0, 19, 21, 23, 25, 27 },
+                snapNodes = horseshoeSnapNodes,
+                freeNodes = horseshoeFreeNodes,
                 alignTerrain = false,
             }
         end
@@ -706,24 +871,36 @@ return {
         -- only to discover which base-game airside meshes exist and where they live; its own
         -- .con files point at ::/assets/stations/air/{misc,lights,luggage,signs}/... and ship
         -- no model files of their own. See DEPENDENCIES_AND_ATTRIBUTION.md.
-        local function deco(id, x, y, yaw)
+        local function deco(id, x, y, yaw, scale)
+            local t
+            if scale and scale ~= 1 then
+                -- Uniform scale with a plain 16-number column-major matrix (same form the landmark
+                -- script uses): rotation about Z scaled by `scale`, translation (x, y, 0).
+                local a = math.rad(yaw or 0)
+                local c, sn = math.cos(a) * scale, math.sin(a) * scale
+                t = { c, sn, 0, 0, -sn, c, 0, 0, 0, 0, scale, 0, x, y, 0, 1 }
+            else
+                t = transf.rotZYXTransl(vec3.degToRad(yaw or 0, 0, 0), vec3.new(x, y, 0))
+            end
             result.models[#result.models + 1] = {
                 id = id,
-                transf = transf.rotZYXTransl(vec3.degToRad(yaw or 0, 0, 0), vec3.new(x, y, 0)),
+                transf = t,
             }
         end
 
         local WINDSOCK   = "::/assets/stations/air/misc/windsock.mdl"
-        local PAPI       = "::/assets/stations/air/lights/approach_light_papi_c.mdl"
-        local END_GREEN  = "::/assets/stations/air/lights/end_light_green_c_small.mdl"
-        local END_RED    = "::/assets/stations/air/lights/end_light_red_c_small.mdl"
-        local FLOOD      = "::/assets/stations/air/lights/flood_light_airfield_c.mdl"
-        local APRON_LAMP = "::/stations/air/airport/ap_lamp.mdl"
+        local WINDSOCK_SCALE = 2.5   -- vanilla windsock is tiny from the play camera
+        local APRON_LAMP_SCALE = 2.0
+        local PAPI       = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_approach_light_papi_c.mdl"
+        local END_GREEN  = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_end_light_green_c_small.mdl"
+        local END_RED    = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_end_light_red_c_small.mdl"
+        local FLOOD      = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_flood_light_airfield_c.mdl"
+        local APRON_LAMP = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_ap_lamp_lgt.mdl"
         -- Yellow runway edge light (Kantenlicht), reused as a hold-short guard light.
-        local GUARD_LIGHT = "::/assets/stations/air/lights/edge_light_runway_a.mdl"
+        local GUARD_LIGHT = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_edge_light_runway_a.mdl"
         -- Green taxiway centreline light. The mesh is a 0.25 m disc on the model origin, so
         -- it can be dropped straight onto a centreline point instead of onto a street edge.
-        local CENTER_LIGHT = "::/assets/stations/air/lights/center_light_taxiway_c.mdl"
+        local CENTER_LIGHT = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_center_light_taxiway_c.mdl"
         -- Location boards and apron ground-support equipment. The vanilla models cull at
         -- 256-733 m, which empties the apron once the camera pulls back to airport-overview
         -- zoom, so the boards and the two cart types point at the long-range wrappers in
@@ -758,10 +935,14 @@ return {
         -- 15 m, so only the ends and the glideslope need models.
         for __, ry in ipairs(landingRunwayYs) do
             deco(END_GREEN, MX(runwayWestX), ry, 0)
-            deco(END_RED,   MX(runwayEastX), ry, 0)
-            -- 60 m in from the threshold and 30 m to the side, well clear of the hold-short
-            -- guard lights that stand on the connector shoulders at the field edges.
-            deco(PAPI, MX(runwayWestX + 60), ry + ((ry < 0) and -30 or 30), MYaw(180))
+            if oceanicCutback and math.abs(ry) == 330 then
+                deco(END_RED, redLightEndX, ry, 0)   -- cut-back inner take-off runway ends at X +460
+            else
+                deco(END_RED, MX(runwayEastX), ry, 0)
+            end
+            -- 10 m in from the runway start and 30 m to the side: beside the start of the runway,
+            -- 40 m short of the X -460 line-up connector so it no longer sits against the taxiway.
+            deco(PAPI, MX(runwayWestX + 10), ry + ((ry < 0) and -30 or 30), MYaw(180))
         end
 
         -- Landing-direction package for every runway end whose slot has no module yet. The
@@ -773,7 +954,7 @@ return {
         -- player's module set is left untouched, so a runway that already carries the module is
         -- not doubled up.
         local TOUCHDOWN_PAD = "::/stations/air/airport/era_c_sm_runway.mdl"
-        local RABBIT        = "::/assets/stations/air/lights/approach_light_rabbit_c.mdl"
+        local RABBIT        = "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/night_approach_light_rabbit_c.mdl"
         for i, ry in ipairs(landingRunwayYs) do
             if params.modules[landingSlotId + i] == nil then
                 deco(TOUCHDOWN_PAD, MX(airportLimitStart + 5), ry, MYaw(180))
@@ -784,8 +965,8 @@ return {
         -- Windsocks: on the grass strip between each runway and its parallel taxiway,
         -- two per campus, clear of the 18 m runway shoulder and the taxiway edge.
         for __, side in ipairs({ -1, 1 }) do
-            deco(WINDSOCK, -380, side * 296, 0)
-            deco(WINDSOCK,  380, side * 296, 0)
+            deco(WINDSOCK, -380, side * 296, 0, WINDSOCK_SCALE)
+            deco(WINDSOCK,  380, side * 296, 0, WINDSOCK_SCALE)
         end
 
         -- Taxiway location boards: one per runway-turnoff junction, set just outside the 26 m
@@ -808,7 +989,7 @@ return {
         for __, side in ipairs({ -1, 1 }) do
             local y = side * JUNCTION_SIGN_Y
             placeSign(taxiwayStartX + 22, y,  90)  -- west turnoff: board faces east
-            placeSign(runwayEastThresholdX + 22, y, 270)  -- east turnoff: board faces west
+            placeSign(taxiwayEndX - 22, y, 270)  -- east turnoff: board faces west
         end
 
         -- Cross-field junction boards. The board above signs the runway turnoff; this
@@ -944,13 +1125,10 @@ return {
             })
         end
         if hasWorldWay then
-            -- Northbound AA along X = -500, then the B bypass 30 m west of it.
+            -- Light only the retained cross-field link, not the removed depot-side bypass.
             centerlinePath({
-                { taxiwayStartX,      taxiSouth_Y },
-                { taxiwayStartX,      taxiNorth_Y },
                 { taxiwayStartX - 30, taxiNorth_Y },
                 { taxiwayStartX - 30, taxiSouth_Y },
-                { taxiwayStartX,      taxiSouth_Y },
             })
         else
             -- World Way off: the symmetrical west and east cross-field links.
@@ -963,11 +1141,13 @@ return {
         for __, side in ipairs({ -1, 1 }) do
             local ty = side * 270
             local holdY = side * 330 - side * 30
-            for __, endX in ipairs({ runwayThresholdX, runwayEastThresholdX }) do
+            for __, endX in ipairs({ taxiwayStartX, taxiwayEndX }) do
+                -- Oceanic east exit has no inner runway to hold short of: the centreline runs up to the outer hold line.
+                local lineEndY = (oceanicCutback and endX == taxiwayEndX) and (side * 389 - side * 30) or holdY
                 -- Approach along the parallel taxiway so the sampled fillet is the concave one
                 -- the paint uses, then follow the connector straight up to the hold line.
-                local approachX = endX + ((endX == runwayThresholdX) and TURN_RADIUS or -TURN_RADIUS)
-                centerlinePath({ { approachX, ty }, { endX, ty }, { endX, holdY } })
+                local approachX = endX + ((endX == taxiwayStartX) and TURN_RADIUS or -TURN_RADIUS)
+                centerlinePath({ { approachX, ty }, { endX, ty }, { endX, lineEndY } })
             end
         end
 
@@ -980,14 +1160,16 @@ return {
         for __, side in ipairs({ -1, 1 }) do
             local innerRunway = side * 330
             local outerRunway = side * 389
-            -- West connector (X = -460) crosses the landing and the take-off runway.
-            for __, holdY in ipairs({ innerRunway - side * 30, outerRunway - side * 30 }) do
-                deco(GUARD_LIGHT, runwayThresholdX - GUARD_X, holdY, 0)
-                deco(GUARD_LIGHT, runwayThresholdX + GUARD_X, holdY, 0)
+            -- Take-off entrance (X -500, X +500 for Standard) only reaches the take-off runway.
+            deco(GUARD_LIGHT, MX(taxiwayStartX) - GUARD_X, innerRunway - side * 30, 0)
+            deco(GUARD_LIGHT, MX(taxiwayStartX) + GUARD_X, innerRunway - side * 30, 0)
+            -- Overrun exit (X +500, X -500 for Standard) crosses the take-off and the landing runway.
+            -- Oceanic: the cut-back inner runway ends short of the connector, so only the outer hold line remains.
+            local exitHolds = oceanicCutback and { outerRunway - side * 30 } or { innerRunway - side * 30, outerRunway - side * 30 }
+            for __, holdY in ipairs(exitHolds) do
+                deco(GUARD_LIGHT, MX(taxiwayEndX) - GUARD_X, holdY, 0)
+                deco(GUARD_LIGHT, MX(taxiwayEndX) + GUARD_X, holdY, 0)
             end
-            -- East connector (X = +460) only reaches the landing runway.
-            deco(GUARD_LIGHT, runwayEastThresholdX - GUARD_X, innerRunway - side * 30, 0)
-            deco(GUARD_LIGHT, runwayEastThresholdX + GUARD_X, innerRunway - side * 30, 0)
         end
 
         -- Ground support equipment. Parked on the apron strip behind the aircraft nose stop:
@@ -1018,18 +1200,32 @@ return {
         for __, side in ipairs({ -1, 1 }) do
             local termId  = (side < 0) and terminal2SlotId or terminal1SlotId
             local hangId  = (side < 0) and hangar2SlotId or hangar1SlotId
+            local mainId  = (side < 0) and mainBuilding2SlotId or mainBuilding1SlotId
             local gates   = moduleXs(termId, slotDistance / 2)
             local hangars = moduleXs(hangId, 0)
+            local mains   = moduleXs(mainId, 0)
             local gseX = {}
 
             -- Every prop goes through gse() so the next one can be tested against it.
-            local function gse(id, x, yaw, halfX)
+            local function gse(id, x, yaw, halfX, scale)
                 gseX[#gseX + 1] = { x - (halfX or 2.6), x + (halfX or 2.6) }
-                deco(id, x, side * GSE_Y, yaw)
+                deco(id, x, side * GSE_Y, yaw, scale)
             end
             local function gseFree(x, half)
                 for __, s in ipairs(gseX) do
                     if x + half > s[1] and x - half < s[2] then return false end
+                end
+                return true
+            end
+            local function slotFree(x, half)
+                for __, gx in ipairs(gates) do
+                    if x + half > gx - 15 and x - half < gx + 15 then return false end
+                end
+                for __, hx in ipairs(hangars) do
+                    if x + half > hx - 22 and x - half < hx + 22 then return false end
+                end
+                for __, mx in ipairs(mains) do
+                    if x + half > mx - 22 and x - half < mx + 22 then return false end
                 end
                 return true
             end
@@ -1064,19 +1260,6 @@ return {
                 end
             end
 
-            -- Staging row in the gap between two stands at least three slots apart: a line of
-            -- cargo dollies ready to be towed out.
-            for i = 1, #gates - 1 do
-                if gates[i + 1] - gates[i] >= 60 then
-                    local mid = (gates[i] + gates[i + 1]) / 2
-                    for __, dx in ipairs({ -4.4, 0, 4.4 }) do
-                        if gseFree(mid + dx, 1.7) then
-                            gse(CARGO_TRAILER, mid + dx, 0, 1.7)
-                        end
-                    end
-                end
-            end
-
             -- Cargo kit in front of an isolated hangar door: a tug, two cargo carts and a low
             -- passenger stair for the crew.
             for i, hx in ipairs(hangars) do
@@ -1095,15 +1278,16 @@ return {
             for i = 1, 4 do
                 for __, dir in ipairs({ -1, 1 }) do
                     local lx = dir * i * 100
-                    if gseFree(lx, 1.0) then
-                        gse(APRON_LAMP, lx, 0, 1.0)
+                    if gseFree(lx, 1.5) and slotFree(lx, 1.5) then
+                        gse(APRON_LAMP, lx, 0, 1.5, APRON_LAMP_SCALE)
                     end
                 end
             end
             for __, dir in ipairs({ -1, 1 }) do
                 for __, off in ipairs({ 0, 10, -10, 20, -20, 30, -30, 40, -40 }) do
-                    if gseFree(dir * 430 + off, 2.6) then
-                        gse(FLOOD, dir * 430 + off, 0, 2.6)
+                    local fx = dir * 430 + off
+                    if gseFree(fx, 2.6) and slotFree(fx, 2.6) then
+                        gse(FLOOD, fx, 0, 2.6)
                         break
                     end
                 end
@@ -1113,8 +1297,8 @@ return {
         -- Flat plaza face appended to the existing EQUAL alignment list so the central
         -- LAX World Way horseshoe apron (X: centralMinX..pavingMaxX, Y: -120..+120, i.e.
         -- -445..540 with World Way On and -530..540 with it Off) is aligned flat to
-        -- z = 0, which lets TF3 clear stray map trees, bushes and rocks left inside the
-        -- concrete paving on placement/configure.
+        -- z = 0. Whether alignment alone clears stray trees is unproven: commit 5c5e8e7 saw trees
+        -- survive in this band; the outer parts of the band get clearing colliders (see clearBox).
         -- A brand-new counter-clockwise table literal on purpose: it must NOT reuse the
         -- plaza groundFace table (sharing one Lua table between groundFaces and
         -- terrainAlignmentLists is not safe for the native converter), and it must NOT
@@ -1132,6 +1316,7 @@ return {
         }
 
         modulesutil.makeAutoExtras(result, autoMaker)
+
         result.subconstructions = {
             {
                 runways = southRunways, models = result.models, colliders = result.colliders,
@@ -1274,19 +1459,41 @@ return {
                 qualifyBaseResources(subcon.models, subcon.groundFaces)
             end
 
-            -- Built-in Station & Depot Range multiplier (1x / 1.5x / 2x / 3x / 4x)
-            local rangeMultipliers = { 1.0, 1.5, 2.0, 3.0, 4.0 }
-            local rangeMult = rangeMultipliers[params.mae_range or 1] or 1.0
-            if rangeMult ~= 1.0 then
-                for _, subcon in ipairs(result.subconstructions) do
-                    if subcon.station and subcon.station.catchmentAreas then
-                        for _, ca in ipairs(subcon.station.catchmentAreas) do
-                            if type(ca.radius) == "number" then ca.radius = ca.radius * rangeMult end
-                        end
+            -- Built-in Station & Depot Range multiplier, 2x (default), 4x or 8x. The saved value
+            -- is the index into this list and the list mirrors the con / metacon param values.
+            local rangeMultipliers = { 2.0, 4.0, 8.0 }
+            local rangeMult = rangeMultipliers[params.mae_range or 1] or rangeMultipliers[1]
+            -- Base Maintenance Capacity: the vanilla hangar ships maintenancePool = 16; LAX raises it
+            -- to 24. Every depot and catchment table is replaced by a fresh copy and its radius is set
+            -- from the base radius read off the module result in this same call, so the pool and the
+            -- range are recomputed from base values on every rebuild and never compound on a table
+            -- shared with a module or kept from an earlier build (Configure range changes included).
+            local LAX_MAINTENANCE_POOL = 24
+            for _, subcon in ipairs(result.subconstructions) do
+                if subcon.depot then
+                    local hangarCopy = {}
+                    for k, v in pairs(subcon.depot) do hangarCopy[k] = v end
+                    if type(hangarCopy.catchmentArea) == "table" then
+                        local ca = {}
+                        for k, v in pairs(hangarCopy.catchmentArea) do ca[k] = v end
+                        if type(ca.radius) == "number" then ca.radius = ca.radius * rangeMult end
+                        hangarCopy.catchmentArea = ca
                     end
-                    if subcon.depot and subcon.depot.catchmentArea and type(subcon.depot.catchmentArea.radius) == "number" then
-                        subcon.depot.catchmentArea.radius = subcon.depot.catchmentArea.radius * rangeMult
+                    hangarCopy.maintenancePool = LAX_MAINTENANCE_POOL
+                    subcon.depot = hangarCopy
+                end
+                if subcon.station and type(subcon.station.catchmentAreas) == "table" then
+                    local areas = {}
+                    for i, ca in ipairs(subcon.station.catchmentAreas) do
+                        local copy = {}
+                        for k, v in pairs(ca) do copy[k] = v end
+                        if type(copy.radius) == "number" then copy.radius = copy.radius * rangeMult end
+                        areas[i] = copy
                     end
+                    local stationCopy = {}
+                    for k, v in pairs(subcon.station) do stationCopy[k] = v end
+                    stationCopy.catchmentAreas = areas
+                    subcon.station = stationCopy
                 end
             end
 

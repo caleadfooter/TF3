@@ -1,8 +1,6 @@
 function data()
 return {
-	-- LAX airport concrete: original, all-climate sand-beige concrete paving.
-	-- Base colour #A7937C is the sampled vanilla airport terminal concrete albedo
-	-- (base stations/air.zip -> airport/mat/tex/bkg_airport_concrete_beige_2_alb.dds).
+	-- LAX airport concrete: all-climate gray concrete with subtle grain.
 	-- Only the albedo is shipped; normal, metal/gloss/AO/height and overlay are
 	-- reused from base asphalt_01 / shared so the mod stays dependency-free.
 	name = _("LAX Airport Concrete"),

@@ -1,0 +1,1741 @@
+function data()
+return {
+		boundingInfo = {
+			bbMax = { 120.235, 14.7946, 3.78975, },
+			bbMin = { -0.122283, -14.7946, -4.3, },
+		},
+		collider = {
+			params = {
+				halfExtents = { 60.1787, 14.7946, 4.04488, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 60, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{
+				node = {
+					children = {
+						{
+							children = {
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, -4, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, -4, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, -9, -4, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 9, -4, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, -9, -4, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 9, -4, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 0, -3.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 0, -3.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 0, -3.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 0, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 0, -3.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 0, -3.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 0, -3.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 0, -3, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 0, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_24",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 6, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_26",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -12, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_25",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 12, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_27",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -6, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60, 0, -2.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_12",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66, 0, -2.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_13",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72, 0, -2.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_14",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78, 0, -2.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_15",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84, 0, -2.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_16",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90, 0, -2.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_17",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96, 0, -2, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_18",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102, 0, -1.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_19",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108, 0, -1.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_20",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114, 0, -1.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod0.msh",
+									name = "approach_lights_c_white_light_21",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120, 0, -1.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 0, -3.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 0, -3.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 0, -3.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 0, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 0, -3.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 0, -3.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 0, -3.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 0, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 0, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_24",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 6, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_26",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -12, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_25",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 12, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_27",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -6, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60, 0, -2.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_12",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66, 0, -2.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_13",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72, 0, -2.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_14",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78, 0, -2.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_15",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84, 0, -2.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_16",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90, 0, -2.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_17",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96, 0, -2, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_18",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102, 0, -1.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_19",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108, 0, -1.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_20",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114, 0, -1.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_lod0.msh",
+									name = "approach_light_c_21",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120, 0, -1.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 9, -3.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 9, -3.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 9, -3.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 9, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 9, -3.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 9, -3.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 9, -3.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 9, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 9, -3.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 9, -3.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 9, -3.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 9, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_20",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 5.2, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 9, -3.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 9, -3.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 9, -3.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 9, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, -9, -3.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_12",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, -9, -3.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_13",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, -9, -3.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_14",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -9, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_19",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -5.2, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_15",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, -9, -3.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_16",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, -9, -3.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_17",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, -9, -3.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_lod0.msh",
+									name = "approach_light_red_c_18",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, -9, -3, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, -9, -3.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_12",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, -9, -3.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_13",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, -9, -3.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_14",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -9, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_white_x3_light_lod0.msh",
+									name = "approach_light_c_white_x3_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -5.2, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_white_x3_light_2_lod0.msh",
+									name = "approach_light_c_white_x3_light_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 5.2, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_15",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, -9, -3.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_16",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, -9, -3.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_17",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, -9, -3.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_lod0.msh",
+									name = "approach_light_c_red_light_18",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, -9, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66, 0, -2.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72, 0, -2.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78, 0, -2.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84, 0, -2.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90, 0, -2.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96, 0, -2, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102, 0, -1.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108, 0, -1.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114, 0, -1.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120, 0, -1.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_lod0.msh",
+									name = "approach_light_rabbit_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60, 0, -2.75, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60.002, 0.57343, 2.28781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_2.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66.002, 0.57343, 2.41281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_3.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72.002, 0.57343, 2.53781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_4.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78.002, 0.57343, 2.66281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_5.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84.002, 0.57343, 2.78781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_6.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90.002, 0.57343, 2.91281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_7.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96.002, 0.57343, 3.03781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_8.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102.002, 0.57343, 3.16281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_9.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108.002, 0.57343, 3.28781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_10.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114.002, 0.57343, 3.41281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_11.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod0.msh",
+									name = "approach_light_rabbit_c_white_light_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120.002, 0.57343, 3.53781, 1, },
+								},
+							},
+							name = "approach_lights",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 15,
+			},
+			{
+				node = {
+					children = {
+						{
+							children = {
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, -4, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, -4, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, -9, -4, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 9, -4, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, -9, -4, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 9, -4, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_23",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 0, -3.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_28",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 0, -3.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_29",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 0, -3.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_30",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 0, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_31",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 0, -3.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_32",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 0, -3.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_33",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 0, -3.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_34",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 0, -3, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_35",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 0, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_36",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 6, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_37",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -12, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_38",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 12, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_39",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -6, -2.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_40",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60, 0, -2.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_41",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66, 0, -2.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_42",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72, 0, -2.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_43",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78, 0, -2.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_44",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84, 0, -2.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_45",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90, 0, -2.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_46",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96, 0, -2, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_47",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102, 0, -1.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_48",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108, 0, -1.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_49",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114, 0, -1.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_23_lod1.msh",
+									name = "approach_lights_c_white_light_50",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120, 0, -1.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_28",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 0, -3.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_29",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 0, -3.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_30",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 0, -3.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_31",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 0, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_32",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 0, -3.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_33",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 0, -3.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_34",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 0, -3.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_35",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 0, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_36",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 0, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_37",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 6, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_38",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -12, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_39",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, 12, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_23",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 54, -6, -2.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_40",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60, 0, -2.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_41",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66, 0, -2.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_42",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72, 0, -2.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_43",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78, 0, -2.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_44",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84, 0, -2.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_45",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90, 0, -2.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_46",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96, 0, -2, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_47",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102, 0, -1.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_48",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108, 0, -1.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_49",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114, 0, -1.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_28_lod1.msh",
+									name = "approach_light_c_50",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120, 0, -1.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 9, -3.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 9, -3.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 9, -3.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 9, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 9, -3.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 9, -3.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 9, -3.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 9, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, 9, -3.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, 9, -3.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, 9, -3.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 9, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, 5.2, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, 9, -3.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, 9, -3.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, 9, -3.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, 9, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_33",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, -9, -3.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_24",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, -9, -3.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_34",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, -9, -3.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_35",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -9, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_36",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -5.2, -3.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_37",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, -9, -3.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_38",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, -9, -3.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_39",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, -9, -3.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_red_c_33_lod1.msh",
+									name = "approach_light_red_c_40",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, -9, -3, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_29",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 6, -9, -3.875, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_30",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 12, -9, -3.75, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_31",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 18, -9, -3.625, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_32",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -9, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_white_x3_light_lod1.msh",
+									name = "approach_light_c_white_x3_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 24, -5.2, -3.5, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_33",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 30, -9, -3.375, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_34",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 36, -9, -3.25, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_35",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 42, -9, -3.125, 1, },
+								},
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_c_red_light_29_lod1.msh",
+									name = "approach_light_c_red_light_36",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 48, -9, -3, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_14",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66, 0, -2.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_15",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72, 0, -2.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_16",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78, 0, -2.375, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_13",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84, 0, -2.25, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_17",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90, 0, -2.125, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_18",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96, 0, -2, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_19",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102, 0, -1.875, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_20",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108, 0, -1.75, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_21",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114, 0, -1.625, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c_22",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120, 0, -1.5, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_14_lod1.msh",
+									name = "approach_light_rabbit_c",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60, 0, -2.75, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60.002, 0.57343, 2.28781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_2.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66.002, 0.57343, 2.41281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_3.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72.002, 0.57343, 2.53781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_4.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78.002, 0.57343, 2.66281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_5.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84.002, 0.57343, 2.78781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_6.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90.002, 0.57343, 2.91281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_7.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96.002, 0.57343, 3.03781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_8.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102.002, 0.57343, 3.16281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_9.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108.002, 0.57343, 3.28781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_10.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114.002, 0.57343, 3.41281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_11.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod1.msh",
+									name = "approach_light_rabbit_c_white_light_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120.002, 0.57343, 3.53781, 1, },
+								},
+							},
+							name = "approach_lights_lod1",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 15,
+				visibleTo = 100,
+			},
+			{
+				node = {
+					children = {
+						{
+							children = {
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod2.msh",
+									name = "approach_lights_c_white_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, -4, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 60.002, 0.57343, 2.28781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_2.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_2",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 66.002, 0.57343, 2.41281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_3.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_3",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 72.002, 0.57343, 2.53781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_4.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_4",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 78.002, 0.57343, 2.66281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_5.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_5",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 84.002, 0.57343, 2.78781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_6.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_6",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 90.002, 0.57343, 2.91281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_7.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_7",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 96.002, 0.57343, 3.03781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_8.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_8",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 102.002, 0.57343, 3.16281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_9.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_9",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 108.002, 0.57343, 3.28781, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_10.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_10",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 114.002, 0.57343, 3.41281, 1, },
+								},
+								{
+									animations = {
+										forever = {
+											params = {
+												id = "::/assets/stations/air/lights/ani/approach_light_rabbit_c/forever/approach_light_rabbit_c_white_light_11.ani",
+											},
+											type = "FILE_REF",
+										},
+									},
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_rabbit_light.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/approach_light_rabbit_c_white_light_lod2.msh",
+									name = "approach_light_rabbit_c_white_light_11",
+									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 120.002, 0.57343, 3.53781, 1, },
+								},
+							},
+							name = "approach_lights_lod2",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 100,
+				visibleTo = 1000,
+			},
+		},
+		metadata = { },
+		version = 2,
+	}
+end

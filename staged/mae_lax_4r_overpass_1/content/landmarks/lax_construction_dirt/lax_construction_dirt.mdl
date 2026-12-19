@@ -1,0 +1,35 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 50, 50, 0.0500081, },
+			bbMin = { -50, -50, 0.0499919, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 50, 50, 8.14721e-06, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0.05, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "mat/lax_construction_dirt.mtl", },
+							mesh = "msh/lax_construction_dirt_lod0_lod0.msh",
+							name = "lax_construction_dirt_lod0",
+							transf = { 1, 0, 0, 0, 0, 1, -1.62921e-07, 0, 0, 1.62921e-07, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 23071.1,
+			},
+		},
+		metadata = { },
+		version = 2,
+	}
+end

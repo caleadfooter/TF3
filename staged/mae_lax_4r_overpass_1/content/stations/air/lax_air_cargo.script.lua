@@ -35,6 +35,8 @@ local function isAirStation(subconstruction)
     return false
 end
 
+local loggedState = {}
+
 function data()
     return {
         updateFn = function(c, p)
@@ -42,9 +44,20 @@ function data()
 
             local spec = loadSpec()
             if not spec then
+                local k = tostring(c.kind) .. ":missing"
+                if not loggedState[k] then
+                    loggedState[k] = true
+                    print("[LAX-AIR-CARGO] updateFn " .. tostring(c.kind) .. " specLoaded=false")
+                end
                 return result
             end
-            if not pcall(spec.injectUtilitySlots, result, "::/stations/air/" .. c.kind .. ".con") then
+            local okSlots, slotErr = pcall(spec.injectUtilitySlots, result, "::/stations/air/" .. c.kind .. ".con")
+            local k = tostring(c.kind) .. ":" .. tostring(okSlots)
+            if not loggedState[k] then
+                loggedState[k] = true
+                print("[LAX-AIR-CARGO] updateFn " .. tostring(c.kind) .. " specLoaded=true slotsInjected=" .. tostring(okSlots) .. (okSlots and "" or (" err=" .. tostring(slotErr))))
+            end
+            if not okSlots then
                 return result
             end
 

@@ -2,6 +2,27 @@
 
 Release notes for the airport mod. The same notes are entered against each uploaded file on mod.io under **Manage → Files**. See the [Operating Manual](operating-manual.md) for how everything works.
 
+## v1.3
+
+### New
+
+- **Maverick LAX Theme Building landmark.** A new landmark under **Air buildings**: place a construction site, supply it with **400 Steel and 400 Sheet Metal** (through a cargo platform next to the site), and watch it grow through three construction stages to the finished Theme Building. On completion it makes aircraft whose closest town is the town it belongs to **15% quieter**. It unlocks at company rank 6 (one per game). See Section 8A of the manual.
+- **Airport lights follow day and night:** runway edge lights, taxiway centreline lights, apron lamps and floodlight masts all switch on at dusk (17:00) and off by day (07:00). Every light type uses the same dusk-to-dawn window.
+- **Finished Theme Building night lighting:** once complete, the building glows at night in purple and blue, with a magenta glow on the saucer and apex. It lights the arches and saucer only and throws no light pools on the ground.
+
+### Fixed
+
+- **Air Cargo Specialization integration repaired:** the cargo hook built into the airport was not attaching, so the specialization slots did not appear in **Configure**; it now does. Needs the Air Cargo Specialization mod enabled in the save.
+
+### Known issues
+
+- The Theme Building needs a cargo platform beside the construction site to receive Steel and Sheet Metal.
+- The Theme Building uses plain solid-colour textures for now.
+
+### Upgrading
+
+- A placed Theme Building site keeps its stage and props. After updating, place a fresh site to see changes.
+
 ## v1.2
 
 ### New and changed

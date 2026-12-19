@@ -5,13 +5,10 @@ return {
     -- Construction-desc params. TF3 builds the Configure window from this desc and shows only entries
     -- with postConstructionModifiable, so this must mirror lax_4r_overpass.metacon.lua exactly
     -- (key / values / defaultIndex / group) or the stored value will not match.
-    -- Landing Direction (rev 24) is placement-only: it has no postConstructionModifiable, so it is not in
-    -- Configure. It is chosen for a brand-new airport, and the default (Left) is the layout existing saves
-    -- already have. World Way Infield was removed in rev 16: the infield is always open. The perimeter fence
-    -- is always built.
+    -- Keep saved layout indices stable: 1 approaches opposite World Way, 2 from World Way.
     params = {
-        { key = "mae_dir",     name = _("Landing Direction"),     group = "maeDir",         values = { _("Left"), _("Right") }, defaultIndex = 1, displayMode = "Horizontal", tooltip = _("Left: aircraft land eastbound on 06R and 07L and take off from 06L and 07R. Right: they land westbound on 24L and 25R and take off from 24R and 25L. Set before placing: it cannot be changed in Configure afterwards.") },
-        { key = "mae_range",   name = _("Station & Depot Range"), group = "range",       values = { "1x", "1.5x", "2x", "3x", "4x" }, defaultIndex = 1, displayMode = "Horizontal", postConstructionModifiable = true },
+        { key = "mae_dir",     name = _("Runway Direction"),  group = "maeDir",         values = { _("Oceanic"), _("Standard") }, defaultIndex = 2, displayMode = "Horizontal", tooltip = _("Standard approaches from the World Way entrance. Oceanic approaches from the opposite end, the shoreline in the reference layout at 310 degrees. Both use the outer runways for landings and inner runways for takeoffs. Set before placing.") },
+        { key = "mae_range",   name = _("Station & Depot Range"), group = "range",       values = { "2x", "4x", "8x" }, defaultIndex = 1, displayMode = "Horizontal", postConstructionModifiable = true },
     },
     soundConfig = {
         soundSet = { name = "::/stations/air/sound/airport_1980.snd.lua" },
@@ -21,5 +18,11 @@ return {
     heightModView = false,
     updateScript = { fileName = "mae_lax_4r_overpass_1::/stations/air/lax_4r_overpass.script@updateFn", params = {} },
     preProcessScript = { fileName = "mae_lax_4r_overpass_1::/stations/air/lax_4r_overpass.script@preProcessFn", params = {} },
+    -- TF3 Tram Track / Catenary tools. Base-game constructions (the modular street station, the
+    -- rail and tram vehicle works) declare the two hooks the same way: isAffectedByToolScript keeps
+    -- a tool off the airport unless it would change tram track, and upgradeScript folds the choice
+    -- into the params updateFn rebuilds from, so the World Way horseshoe is re-laid in place.
+    isAffectedByToolScript = { fileName = "mae_lax_4r_overpass_1::/stations/air/lax_4r_overpass.script@isAffectedByToolFn", params = {} },
+    upgradeScript = { fileName = "mae_lax_4r_overpass_1::/stations/air/lax_4r_overpass.script@upgradeFn", params = {} },
 }
 end

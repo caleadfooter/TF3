@@ -1,0 +1,73 @@
+function data()
+return { 
+		boundingInfo = { 
+			bbMax = { 1.01198, 0, 0.190362, },
+			bbMin = { -1.01442, -0.466919, -0.236437, },
+		},
+		collider = { 
+			params = { 
+				halfExtents = { 1.0132, 0.233459, 0.213399, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "::/stations/air/airport/mat/bkg_airport_props.mtl", },
+							mesh = "::/stations/air/airport/msh/ap_lamp_lod0.msh",
+							name = "ap_lamp",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 60.2832,
+			},
+			{ 
+				node = { 
+					children = {
+						{ 
+							materials = { "::/stations/air/airport/mat/bkg_airport_props.mtl", },
+							mesh = "::/stations/air/airport/msh/ap_lamp_lod1.msh",
+							name = "ap_lamp",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 60.2832,
+				visibleTo = 180.85,
+			},
+		},
+		metadata = { 
+			lightSourceList = { 
+				lights = {
+					{ 
+						angleMax = 30,
+						color = { 1, 0.883433, 0.57451, },
+						fromTime = 17,
+						invertMask = true,
+						lightId = "",
+						mask = 0,
+						meshId = "",
+						mode = "LIGHT",
+						radius = 10,
+						strength = 1,
+						toTime = 7,
+						transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, },
+						type = "SPOT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+				},
+			},
+		},
+		version = 2,
+	}
+end

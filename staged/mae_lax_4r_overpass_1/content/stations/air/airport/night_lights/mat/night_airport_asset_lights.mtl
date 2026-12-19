@@ -1,0 +1,58 @@
+function data()
+return {
+		__version = "",
+		order = 0,
+		params = {
+			emissive_scale = {
+				fragmentProperties = {
+					{
+						emissiveScale = { 150, 150, 150, },
+						fromTime = -1,
+						toTime = -1,
+					},
+				},
+			},
+			fade_out_range = {
+				vertexProperties = {
+					{
+						fadeOutEndDist = 250,
+						fadeOutStartDist = 100,
+					},
+				},
+			},
+			light_receiver = {
+				fragmentProperties = {
+					{
+						isLegacyMaterial = true,
+						lightMask = 2,
+					},
+				},
+			},
+			map_emissive = {
+				fragmentSamplers = {
+					emissiveTex = {
+						fileName = "::/assets/stations/air/shared/mat/tex/airport_asset_lights_all.dds",
+						type = "TWOD",
+					},
+				},
+			},
+			polygon_offset = {
+				fragmentProperties = {
+					{
+						factor = -4,
+						forceDepthWrite = true,
+						units = -4,
+					},
+				},
+			},
+			two_sided = {
+				fragmentProperties = {
+					{
+						flipNormal = false,
+					},
+				},
+			},
+		},
+		type = "EMISSIVE",
+	}
+end

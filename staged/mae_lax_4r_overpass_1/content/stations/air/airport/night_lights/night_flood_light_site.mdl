@@ -1,0 +1,85 @@
+function data()
+return {
+		boundingInfo = {
+			bbMax = { 0.51047, 0.875819, 16, },
+			bbMin = { -0.77992, -0.875819, -0.2, },
+		},
+		collider = {
+			params = {
+				halfExtents = { 0.645195, 0.875819, 8.1, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{
+				node = {
+					children = {
+						{
+							children = {
+								{
+									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/flood_light_white_light_lod0.msh",
+									name = "flood_light_white_light",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+								{
+									materials = { "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+									mesh = "::/assets/stations/air/lights/msh/flood_light_airfield_c_lod0.msh",
+									name = "flood_light_airfield_c",
+									transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+								},
+							},
+							name = "flood_light",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 1097.53,
+			},
+		},
+		metadata = {
+			lightSourceList = {
+				lights = {
+					{
+						angleMax = 75,
+						color = { 1, 0.92, 0.78, },
+						fromTime = 17,
+						invertMask = true,
+						lightId = "",
+						mask = 0,
+						meshId = "",
+						mode = "LIGHT",
+						radius = 48,
+						strength = 1.5,
+						toTime = 7,
+						transf = { 0, 0, -1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 15.5, 1, },
+						type = "SPOT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+					{
+						color = { 1, 0.92, 0.78, },
+						fromTime = 17,
+						invertMask = true,
+						lightId = "",
+						mask = 32,
+						meshId = "RootNode",
+						mode = "LIGHT",
+						radius = 48,
+						strength = 1.5,
+						toTime = 7,
+						transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 12, 0, 15.5, 1, },
+						type = "POINT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+				},
+			},
+		},
+		version = 2,
+	}
+end

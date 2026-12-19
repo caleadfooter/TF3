@@ -1,0 +1,64 @@
+function data()
+return {
+		boundingInfo = {
+			bbMax = { 0.246142, 0.246142, 0.00809426, },
+			bbMin = { -0.246141, -0.246142, -0.00213514, },
+		},
+		collider = {
+			params = {
+				halfExtents = { 0.246142, 0.246142, 0.0051147, },
+			},
+			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+			type = "BOX",
+		},
+		lods = {
+			{
+				node = {
+					children = {
+						{
+							materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
+							mesh = "::/assets/stations/air/lights/msh/center_light_green_lod0.msh",
+							name = "center_light_green",
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+						},
+					},
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 0,
+				visibleTo = 200,
+			},
+			{
+				node = {
+					name = "RootNode",
+					transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
+				},
+				visibleFrom = 200,
+				visibleTo = 1000,
+			},
+		},
+		metadata = {
+			lightSourceList = {
+				lights = {
+					{
+						color = { 0, 0.47451, 0, },
+						fromTime = 17,
+						invertMask = true,
+						lightId = "",
+						mask = 32,
+						meshId = "RootNode",
+						mode = "LIGHT",
+						radius = 4,
+						strength = 3,
+						toTime = 7,
+						transf = { 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, -1, 0, 0, 0, 0.1, 1, },
+						type = "POINT",
+						visibleFrom = -1,
+						visibleTo = -1,
+					},
+				},
+			},
+		},
+		version = 2,
+	}
+end
