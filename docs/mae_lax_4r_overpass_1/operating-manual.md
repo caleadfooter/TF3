@@ -265,13 +265,6 @@ The **Maverick LAX Theme Building** ships inside the same mod as a separate plop
 
 **At night.** The finished Theme Building glows from dusk (17:00) to 07:00 in purple and blue, with a magenta glow on the saucer and the apex. The glow lights only the arches and the saucer; the building throws no floodlight pools on the ground. The worksite floodlights used in stages 1 to 3 (see Section 5) go away when the building is completed.
 
-**Good to know**
-
-* **Fresh sites only after an update.** A placed site keeps the props and stage it was built with. After a mod update, place a new site to see changes.
-* **Stage heights are model sizes,** not delivery percentages: stage 1 is the empty lot, and the stage thresholds are roughly thirds of the 800 units.
-* **The name** shows the nearest town in front of the building name (for example *Fountain Maverick LAX Theme Building*). That is the game's own naming, not an error.
-* **Rename (pencil):** Open the finished landmark and select the pencil beside its name if the button appears. Rename support depends on the landmark's entity window, which is not verified from shipped code — if the pencil does not appear, the name is fixed to the nearest town plus the building name.
-
 ## 9. Quick Troubleshooting
 
 | Symptom | Cause & Fix |
