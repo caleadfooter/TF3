@@ -22,6 +22,7 @@ Release notes for the airport mod. The same notes are entered against each uploa
 ### Upgrading
 
 - A placed Theme Building site keeps its stage and props. After updating, place a fresh site to see changes.
+- If you subscribed to the earlier listing, subscribe to this page instead, because the original was archived.
 
 ## v1.2
 

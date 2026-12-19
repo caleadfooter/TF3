@@ -6,7 +6,7 @@
 
 **Creator:** [Maverick_Mach10](https://mod.io/u/maverick-mach10) · **Source & Issues:** [https://github.com/caleadfooter/TF3](https://github.com/caleadfooter/TF3)
 
-* **One Mod, No Required Dependencies:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) - the airport, the Helicopter Depot, the **Theme Building** landmark and the Air Cargo Specialization integration all ship inside this single mod.
+* **One Mod, No Required Dependencies:** [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport1) - the airport, the Helicopter Depot, the **Theme Building** landmark and the Air Cargo Specialization integration all ship inside this single mod.
 
 * **Optional Add-Ons:** [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) by NewBread\_ (specialized air cargo, integrated directly into this airport mod when enabled) and [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) (mod.io ID `6468560`, supply-stock maintenance for the Helicopter Depot). Both are optional; no separate adapter mod is needed.
 
@@ -48,7 +48,7 @@ Inspired by Los Angeles International Airport (LAX), **Maverick LAX 4-Runway Ove
 
 ## 2. Installation & Load Order
 
-* **What to subscribe to:** exactly **one mod** - [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport). Activate it in the save and the airport, its **Helicopter Depot** (Section 8), the **Theme Building** landmark (Section 8A) and the air cargo integration are all available.
+* **What to subscribe to:** exactly **one mod** - [Maverick LAX 4-Runway Overpass Airport](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport1). Activate it in the save and the airport, its **Helicopter Depot** (Section 8), the **Theme Building** landmark (Section 8A) and the air cargo integration are all available.
 
 * **No load order to maintain.** The airport declares no required dependencies. Enable the mod on its own and everything in Sections 1-8A works without any extra add-on.
 

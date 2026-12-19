@@ -13,7 +13,7 @@
 
 An LAX-inspired, modular international airport for *Transport Fever 3*: four parallel runways, 24+ terminal slots, a road underpass beneath the whole airfield, an electrified World Way loop for buses and trams, a standalone helicopter depot and the LAX Theme Building landmark - all in one mod with no required dependencies.
 
-**Download:** [Maverick LAX 4-Runway Overpass Airport on mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · **Author:** [Maverick_Mach10](https://mod.io/u/maverick-mach10)
+**Download:** [Maverick LAX 4-Runway Overpass Airport on mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport1) · **Author:** [Maverick_Mach10](https://mod.io/u/maverick-mach10)
 
 ### Read the manual
 
@@ -35,7 +35,7 @@ An LAX-inspired, modular international airport for *Transport Fever 3*: four par
 
 ### Install
 
-1. Subscribe to the [airport on mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport), or find it in TF3's Mod Hub.
+1. Subscribe to the [airport on mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport1), or find it in TF3's Mod Hub.
 2. Enable it in your game configuration. Start with a copy of your save and keep your existing saves backed up.
 3. Optional: also subscribe to [Air Cargo Specialization](https://mod.io/g/transportfever3/m/air-cargo-specialization) (`6526800`) for specialized air cargo, and [Advanced Maintenance](https://mod.io/g/transportfever3/m/advanced-maintenance#description) (`6468560`) for supply-stock bonuses at the Helicopter Depot.
 

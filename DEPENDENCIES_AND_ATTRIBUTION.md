@@ -2,7 +2,7 @@
 
 ## Maverick LAX 4-Runway Overpass Airport (v1.2)
 
-- Download: [mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport) · Author: [Maverick_Mach10](https://mod.io/u/maverick-mach10)
+- Download: [mod.io](https://mod.io/g/transportfever3/m/maverick-lax-4-runway-overpass-airport1) · Author: [Maverick_Mach10](https://mod.io/u/maverick-mach10)
 - **Required mods: none.** The airport is dependency-free and references base-game assets through `::/` paths only.
 
 ## Optional add-ons
