@@ -1564,12 +1564,6 @@ return {
 						{
 							children = {
 								{
-									materials = { "mae_lax_4r_overpass_1::/stations/air/airport/night_lights/mat/night_airport_asset_lights.mtl", "::/assets/stations/air/shared/mat/asset_set_era_c.mtl", },
-									mesh = "::/assets/stations/air/lights/msh/approach_lights_c_white_light_lod2.msh",
-									name = "approach_lights_c_white_light",
-									transf = { 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, 0, 1.5, 0, 0, 0, -4, 1, },
-								},
-								{
 									animations = {
 										forever = {
 											params = {

@@ -11,7 +11,7 @@ return {
 					children = {
 						{
 							materials = { "mat/lax_arch.mtl", "mat/lax_saucer.mtl", "mat/lax_core.mtl", },
-							mesh = "msh/Arch1_lod0.msh",
+							mesh = "msh/arch1_lod0.msh",
 							name = "lax_theme_building_lod0",
 							transf = { 1, 0, 0, 0, 0, 1, -1.62921e-07, 0, 0, 1.62921e-07, 1, 0, 0, 0, 0, 1, },
 						},
